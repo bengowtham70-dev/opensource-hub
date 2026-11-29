@@ -1,119 +1,119 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T15:09:38.193Z",
+  "generatedAt": "2026-11-29T15:12:20.009Z",
   "source": "actions",
   "stars": {
-    "toeverything/AFFiNE": 79726,
-    "usebruno/bruno": 48626,
-    "penpot/penpot": 62859,
-    "zulip/zulip": 26323,
-    "LibreOffice/core": 4717,
-    "GNOME/gimp": 6633,
-    "Inkscape/inkscape": 4169,
-    "nextcloud/server": 37663,
-    "bitwarden/clients": 14351,
-    "keepassxreboot/keepassxc": 30251,
-    "jitsi/jitsi-meet": 30311,
-    "mattermost/focalboard": 26571,
-    "makeplane/plane": 63309,
+    "toeverything/AFFiNE": 80164,
+    "usebruno/bruno": 48637,
+    "penpot/penpot": 62892,
+    "zulip/zulip": 26333,
+    "LibreOffice/core": 4720,
+    "GNOME/gimp": 6634,
+    "Inkscape/inkscape": 4170,
+    "nextcloud/server": 37678,
+    "bitwarden/clients": 14354,
+    "keepassxreboot/keepassxc": 30272,
+    "jitsi/jitsi-meet": 30325,
+    "mattermost/focalboard": 26576,
+    "makeplane/plane": 63365,
     "wekan/wekan": 21179,
-    "nocodb/nocodb": 65633,
-    "excalidraw/excalidraw": 136445,
-    "languagetool-org/languagetool": 15312,
-    "KDE/kdenlive": 6211,
-    "metabase/metabase": 50645,
-    "supabase/supabase": 115494,
-    "goauthentik/authentik": 26504,
-    "coollabsio/coolify": 67071,
-    "go-vikunja/vikunja": 6199,
-    "navidrome/navidrome": 24997,
-    "opf/openproject": 17817,
-    "laurent22/joplin": 57397,
-    "darktable-org/darktable": 13521,
-    "containers/podman-desktop": 8219,
-    "immich-app/immich": 120325,
-    "jellyfin/jellyfin": 59848,
-    "calcom/cal.com": 50456,
-    "Stirling-Tools/Stirling-PDF": 97651,
-    "activepieces/activepieces": 25767,
-    "twentyhq/twenty": 61597,
-    "matomo-org/matomo": 22071,
-    "haiwen/seafile": 15506,
-    "keycloak/keycloak": 38106,
-    "minio/minio": 61263,
-    "dokku/dokku": 32238,
-    "louislam/uptime-kuma": 94988,
-    "revoltchat/backend": 3489,
+    "nocodb/nocodb": 65651,
+    "excalidraw/excalidraw": 136490,
+    "languagetool-org/languagetool": 15315,
+    "KDE/kdenlive": 6220,
+    "metabase/metabase": 50664,
+    "supabase/supabase": 115613,
+    "goauthentik/authentik": 26508,
+    "coollabsio/coolify": 67255,
+    "go-vikunja/vikunja": 6207,
+    "navidrome/navidrome": 25045,
+    "opf/openproject": 17845,
+    "laurent22/joplin": 57415,
+    "darktable-org/darktable": 13527,
+    "containers/podman-desktop": 8223,
+    "immich-app/immich": 120434,
+    "jellyfin/jellyfin": 59887,
+    "calcom/cal.com": 50479,
+    "Stirling-Tools/Stirling-PDF": 97694,
+    "activepieces/activepieces": 25783,
+    "twentyhq/twenty": 61645,
+    "matomo-org/matomo": 22073,
+    "haiwen/seafile": 15505,
+    "keycloak/keycloak": 38120,
+    "minio/minio": 61272,
+    "dokku/dokku": 32241,
+    "louislam/uptime-kuma": 95025,
+    "revoltchat/backend": 3491,
     "element-hq/element-web": 13686,
-    "mautic/mautic": 11132,
-    "writefreely/writefreely": 5298,
-    "formbricks/formbricks": 13311,
-    "LimeSurvey/LimeSurvey": 3807,
+    "mautic/mautic": 11141,
+    "writefreely/writefreely": 5299,
+    "formbricks/formbricks": 13319,
+    "LimeSurvey/LimeSurvey": 3808,
     "Chocobozzz/PeerTube": 15440,
-    "NatronGitHub/Natron": 5781,
-    "FreeCAD/freecad": 35854,
-    "JuliaLang/julia": 49310,
-    "chatwoot/chatwoot": 40717,
-    "zammad/zammad": 6157,
+    "NatronGitHub/Natron": 5786,
+    "FreeCAD/freecad": 35872,
+    "JuliaLang/julia": 49311,
+    "chatwoot/chatwoot": 40771,
+    "zammad/zammad": 6158,
     "akaunting/akaunting": 10353,
-    "medusajs/medusa": 37480,
-    "logseq/logseq": 45738,
-    "getlago/lago": 10933,
-    "mastodon/mastodon": 50576,
-    "LibreTranslate/LibreTranslate": 17870,
-    "home-assistant/core": 92496,
-    "outline/outline": 41406,
-    "SigNoz/signoz": 32752,
-    "AppFlowy-IO/AppFlowy": 79702,
-    "n8n-io/n8n": 212356,
-    "rustdesk/rustdesk": 131910,
-    "grafana/grafana": 78225,
-    "strapi/strapi": 73583,
-    "apache/superset": 75721,
-    "TryGhost/Ghost": 55949,
-    "appwrite/appwrite": 58603,
-    "meilisearch/meilisearch": 60030,
-    "VSCodium/vscodium": 34308,
-    "dani-garcia/vaultwarden": 71760,
-    "PostHog/posthog": 41217,
-    "umami-software/umami": 40455,
-    "documenso/documenso": 15942,
-    "bram2w/baserow": 6399,
-    "saleor/saleor": 23618,
-    "knadh/listmonk": 24500,
-    "zadam/trilium": 39121,
+    "medusajs/medusa": 37500,
+    "logseq/logseq": 45749,
+    "getlago/lago": 10937,
+    "mastodon/mastodon": 50591,
+    "LibreTranslate/LibreTranslate": 17882,
+    "home-assistant/core": 92525,
+    "outline/outline": 41412,
+    "SigNoz/signoz": 32757,
+    "AppFlowy-IO/AppFlowy": 79749,
+    "n8n-io/n8n": 212449,
+    "rustdesk/rustdesk": 132034,
+    "grafana/grafana": 78319,
+    "strapi/strapi": 73593,
+    "apache/superset": 75736,
+    "TryGhost/Ghost": 55950,
+    "appwrite/appwrite": 58636,
+    "meilisearch/meilisearch": 60044,
+    "VSCodium/vscodium": 34325,
+    "dani-garcia/vaultwarden": 71806,
+    "PostHog/posthog": 41233,
+    "umami-software/umami": 40478,
+    "documenso/documenso": 15951,
+    "bram2w/baserow": 6404,
+    "saleor/saleor": 23619,
+    "knadh/listmonk": 24510,
+    "zadam/trilium": 39141,
     "taigaio/taiga-back": 858,
-    "valkey-io/valkey": 27916,
-    "ollama/ollama": 188387,
-    "open-webui/open-webui": 159723,
-    "qdrant/qdrant": 35752,
-    "chroma-core/chroma": 29800,
-    "netdata/netdata": 81674,
-    "gravitational/teleport": 21153,
-    "KDE/krita": 10830,
-    "blender/blender": 22657,
-    "obsproject/obs-studio": 80159,
-    "paperless-ngx/paperless-ngx": 48735,
-    "mattermost/mattermost": 39728,
-    "pocketbase/pocketbase": 61593,
-    "typesense/typesense": 27184,
-    "NginxProxyManager/nginx-proxy-manager": 34916,
-    "caddyserver/caddy": 79664,
-    "woodpecker-ci/woodpecker": 8298,
-    "windmill-labs/windmill": 18752,
-    "pi-hole/pi-hole": 62267,
-    "AdguardTeam/AdGuardHome": 38908,
-    "BookStackApp/BookStack": 19156,
-    "RocketChat/Rocket.Chat": 46494,
-    "audacity/audacity": 19208,
-    "mltframework/shotcut": 15819,
+    "valkey-io/valkey": 27922,
+    "ollama/ollama": 188497,
+    "open-webui/open-webui": 159797,
+    "qdrant/qdrant": 35761,
+    "chroma-core/chroma": 29803,
+    "netdata/netdata": 81690,
+    "gravitational/teleport": 21154,
+    "KDE/krita": 10838,
+    "blender/blender": 22783,
+    "obsproject/obs-studio": 80218,
+    "paperless-ngx/paperless-ngx": 48776,
+    "mattermost/mattermost": 39739,
+    "pocketbase/pocketbase": 61601,
+    "typesense/typesense": 27188,
+    "NginxProxyManager/nginx-proxy-manager": 34919,
+    "caddyserver/caddy": 79704,
+    "woodpecker-ci/woodpecker": 8302,
+    "windmill-labs/windmill": 18768,
+    "pi-hole/pi-hole": 62285,
+    "AdguardTeam/AdGuardHome": 38934,
+    "BookStackApp/BookStack": 19158,
+    "RocketChat/Rocket.Chat": 46510,
+    "audacity/audacity": 19216,
+    "mltframework/shotcut": 15827,
     "caprover/caprover": 15209,
-    "k3s-io/k3s": 34553,
-    "cryptpad/cryptpad": 8109
+    "k3s-io/k3s": 34568,
+    "cryptpad/cryptpad": 8112
   },
   "meta": {
     "toeverything/AFFiNE": {
-      "pushedAt": "2026-11-28T14:40:03Z",
+      "pushedAt": "2026-11-29T14:43:32Z",
       "archived": false,
       "createdAt": "2022-07-31T18:45:21Z",
       "latestTag": "v0.27.4"
@@ -125,25 +125,25 @@
       "latestTag": "v4.4.0"
     },
     "penpot/penpot": {
-      "pushedAt": "2026-11-28T10:30:48Z",
+      "pushedAt": "2026-11-29T12:53:04Z",
       "archived": false,
       "createdAt": "2015-12-29T22:09:07Z",
       "latestTag": "2.19.5"
     },
     "zulip/zulip": {
-      "pushedAt": "2026-11-27T13:35:03Z",
+      "pushedAt": "2026-11-29T05:20:47Z",
       "archived": false,
       "createdAt": "2015-09-25T16:37:25Z",
       "latestTag": "13.3"
     },
     "LibreOffice/core": {
-      "pushedAt": "2026-11-28T12:18:41Z",
+      "pushedAt": "2026-11-29T15:07:11Z",
       "archived": false,
       "createdAt": "2013-10-31T15:46:52Z",
       "latestTag": null
     },
     "GNOME/gimp": {
-      "pushedAt": "2026-11-28T15:04:53Z",
+      "pushedAt": "2026-11-29T14:24:40Z",
       "archived": false,
       "createdAt": "2012-06-03T13:37:45Z",
       "latestTag": null
@@ -155,19 +155,19 @@
       "latestTag": null
     },
     "nextcloud/server": {
-      "pushedAt": "2026-11-28T14:14:57Z",
+      "pushedAt": "2026-11-29T15:10:34Z",
       "archived": false,
       "createdAt": "2016-06-02T07:44:14Z",
       "latestTag": "v35.0.3"
     },
     "bitwarden/clients": {
-      "pushedAt": "2026-11-28T13:00:45Z",
+      "pushedAt": "2026-11-28T20:59:17Z",
       "archived": false,
       "createdAt": "2016-03-09T23:14:01Z",
       "latestTag": "cli-v2026.11.1"
     },
     "keepassxreboot/keepassxc": {
-      "pushedAt": "2026-11-24T16:59:12Z",
+      "pushedAt": "2026-11-29T04:38:42Z",
       "archived": false,
       "createdAt": "2016-02-28T15:52:40Z",
       "latestTag": "2.8.0"
@@ -191,85 +191,85 @@
       "latestTag": "v1.5.1"
     },
     "wekan/wekan": {
-      "pushedAt": "2026-11-27T18:34:28Z",
+      "pushedAt": "2026-11-29T11:53:22Z",
       "archived": false,
       "createdAt": "2014-01-21T01:26:28Z",
       "latestTag": "v13.36"
     },
     "nocodb/nocodb": {
-      "pushedAt": "2026-11-28T11:29:36Z",
+      "pushedAt": "2026-11-29T14:50:39Z",
       "archived": false,
       "createdAt": "2017-10-29T18:51:48Z",
       "latestTag": "2026.11.0"
     },
     "excalidraw/excalidraw": {
-      "pushedAt": "2026-11-28T14:39:37Z",
+      "pushedAt": "2026-11-28T21:41:28Z",
       "archived": false,
       "createdAt": "2020-01-02T01:04:43Z",
       "latestTag": "v0.18.1"
     },
     "languagetool-org/languagetool": {
-      "pushedAt": "2026-11-28T14:52:47Z",
+      "pushedAt": "2026-11-29T08:31:55Z",
       "archived": false,
       "createdAt": "2013-08-08T16:37:22Z",
       "latestTag": null
     },
     "KDE/kdenlive": {
-      "pushedAt": "2026-11-28T02:14:22Z",
+      "pushedAt": "2026-11-29T14:57:24Z",
       "archived": false,
       "createdAt": "2015-09-18T13:16:08Z",
       "latestTag": null
     },
     "metabase/metabase": {
-      "pushedAt": "2026-11-28T14:49:56Z",
+      "pushedAt": "2026-11-29T15:09:54Z",
       "archived": false,
       "createdAt": "2015-02-02T19:25:47Z",
       "latestTag": "v0.65.6"
     },
     "supabase/supabase": {
-      "pushedAt": "2026-11-28T14:38:05Z",
+      "pushedAt": "2026-11-29T14:14:59Z",
       "archived": false,
       "createdAt": "2019-10-12T05:56:49Z",
       "latestTag": "v1.26.08"
     },
     "goauthentik/authentik": {
-      "pushedAt": "2026-11-28T13:52:13Z",
+      "pushedAt": "2026-11-29T15:00:44Z",
       "archived": false,
       "createdAt": "2019-12-30T09:19:48Z",
       "latestTag": "version/2026.8.7"
     },
     "coollabsio/coolify": {
-      "pushedAt": "2026-11-28T14:57:21Z",
+      "pushedAt": "2026-11-29T15:09:01Z",
       "archived": false,
       "createdAt": "2021-01-25T20:54:01Z",
-      "latestTag": "v4.7.9"
+      "latestTag": "v4.7.10"
     },
     "go-vikunja/vikunja": {
-      "pushedAt": "2026-11-28T12:09:18Z",
+      "pushedAt": "2026-11-29T10:12:10Z",
       "archived": false,
       "createdAt": "2018-11-28T19:52:27Z",
       "latestTag": "v2.8.0"
     },
     "navidrome/navidrome": {
-      "pushedAt": "2026-11-28T10:09:23Z",
+      "pushedAt": "2026-11-29T10:09:47Z",
       "archived": false,
       "createdAt": "2016-02-24T23:25:12Z",
       "latestTag": "v0.64.2"
     },
     "opf/openproject": {
-      "pushedAt": "2026-11-28T10:29:53Z",
+      "pushedAt": "2026-11-29T03:36:26Z",
       "archived": false,
       "createdAt": "2012-11-28T09:59:11Z",
       "latestTag": "v17.8.3"
     },
     "laurent22/joplin": {
-      "pushedAt": "2026-11-28T15:02:17Z",
+      "pushedAt": "2026-11-29T13:17:03Z",
       "archived": false,
       "createdAt": "2017-01-16T21:49:41Z",
       "latestTag": "v3.7.24"
     },
     "darktable-org/darktable": {
-      "pushedAt": "2026-11-28T07:30:59Z",
+      "pushedAt": "2026-11-29T11:14:56Z",
       "archived": false,
       "createdAt": "2012-03-21T21:53:04Z",
       "latestTag": "release-5.6.2"
@@ -281,13 +281,13 @@
       "latestTag": "v1.31.0"
     },
     "immich-app/immich": {
-      "pushedAt": "2026-11-28T12:33:10Z",
+      "pushedAt": "2026-11-29T14:02:05Z",
       "archived": false,
       "createdAt": "2022-02-03T15:56:27Z",
       "latestTag": "v3.4.2"
     },
     "jellyfin/jellyfin": {
-      "pushedAt": "2026-11-27T03:17:34Z",
+      "pushedAt": "2026-11-29T10:01:44Z",
       "archived": false,
       "createdAt": "2018-12-09T06:36:45Z",
       "latestTag": "v12.4"
@@ -299,25 +299,25 @@
       "latestTag": "v6.2.0"
     },
     "Stirling-Tools/Stirling-PDF": {
-      "pushedAt": "2026-11-28T13:47:30Z",
+      "pushedAt": "2026-11-29T13:33:06Z",
       "archived": false,
       "createdAt": "2023-01-27T18:22:42Z",
       "latestTag": "v3.5.0"
     },
     "activepieces/activepieces": {
-      "pushedAt": "2026-11-28T14:36:35Z",
+      "pushedAt": "2026-11-29T15:07:01Z",
       "archived": false,
       "createdAt": "2022-12-03T02:52:46Z",
       "latestTag": "0.94.0"
     },
     "twentyhq/twenty": {
-      "pushedAt": "2026-11-28T15:02:53Z",
+      "pushedAt": "2026-11-29T15:10:17Z",
       "archived": false,
       "createdAt": "2022-12-01T13:04:40Z",
       "latestTag": "twenty/v2.65.0"
     },
     "matomo-org/matomo": {
-      "pushedAt": "2026-11-27T18:34:41Z",
+      "pushedAt": "2026-11-29T04:53:32Z",
       "archived": false,
       "createdAt": "2011-03-30T21:18:17Z",
       "latestTag": "6.0.0"
@@ -329,7 +329,7 @@
       "latestTag": "v9.0.5"
     },
     "keycloak/keycloak": {
-      "pushedAt": "2026-11-28T06:04:50Z",
+      "pushedAt": "2026-11-29T03:06:18Z",
       "archived": false,
       "createdAt": "2013-07-02T13:38:51Z",
       "latestTag": "26.8.2"
@@ -341,19 +341,19 @@
       "latestTag": "RELEASE.2025-10-15T17-29-55Z"
     },
     "dokku/dokku": {
-      "pushedAt": "2026-11-28T14:37:49Z",
+      "pushedAt": "2026-11-29T06:35:24Z",
       "archived": false,
       "createdAt": "2013-06-08T10:26:57Z",
       "latestTag": "v0.38.34"
     },
     "louislam/uptime-kuma": {
-      "pushedAt": "2026-11-28T11:56:53Z",
+      "pushedAt": "2026-11-29T10:48:06Z",
       "archived": false,
       "createdAt": "2021-07-03T01:02:42Z",
       "latestTag": "2.5.12"
     },
     "revoltchat/backend": {
-      "pushedAt": "2026-11-28T12:26:01Z",
+      "pushedAt": "2026-11-29T09:04:22Z",
       "archived": false,
       "createdAt": "2021-06-15T13:11:41Z",
       "latestTag": "v0.16.5"
@@ -377,13 +377,13 @@
       "latestTag": "v0.17.3"
     },
     "formbricks/formbricks": {
-      "pushedAt": "2026-11-28T07:07:15Z",
+      "pushedAt": "2026-11-29T12:14:22Z",
       "archived": false,
       "createdAt": "2022-06-06T04:25:21Z",
       "latestTag": "6.2.3"
     },
     "LimeSurvey/LimeSurvey": {
-      "pushedAt": "2026-11-27T18:17:19Z",
+      "pushedAt": "2026-11-29T14:40:01Z",
       "archived": false,
       "createdAt": "2012-01-30T14:14:53Z",
       "latestTag": null
@@ -395,7 +395,7 @@
       "latestTag": "v8.3.2"
     },
     "NatronGitHub/Natron": {
-      "pushedAt": "2026-11-28T14:02:14Z",
+      "pushedAt": "2026-11-29T15:08:19Z",
       "archived": false,
       "createdAt": "2018-01-10T10:15:28Z",
       "latestTag": "v2.5.0"
@@ -407,7 +407,7 @@
       "latestTag": "1.1.4"
     },
     "JuliaLang/julia": {
-      "pushedAt": "2026-11-28T13:31:38Z",
+      "pushedAt": "2026-11-29T13:45:31Z",
       "archived": false,
       "createdAt": "2011-04-21T07:01:50Z",
       "latestTag": "v1.13.4"
@@ -431,25 +431,25 @@
       "latestTag": "3.3.2"
     },
     "medusajs/medusa": {
-      "pushedAt": "2026-11-27T15:43:04Z",
+      "pushedAt": "2026-11-28T19:14:28Z",
       "archived": false,
       "createdAt": "2020-01-18T13:39:04Z",
       "latestTag": "v2.23.1"
     },
     "logseq/logseq": {
-      "pushedAt": "2026-11-28T14:53:52Z",
+      "pushedAt": "2026-11-29T15:09:18Z",
       "archived": false,
       "createdAt": "2020-05-23T00:06:06Z",
       "latestTag": "2.0.2"
     },
     "getlago/lago": {
-      "pushedAt": "2026-11-28T09:33:15Z",
+      "pushedAt": "2026-11-29T14:05:15Z",
       "archived": false,
       "createdAt": "2022-02-28T09:22:45Z",
       "latestTag": "v1.57.0"
     },
     "mastodon/mastodon": {
-      "pushedAt": "2026-11-28T15:04:25Z",
+      "pushedAt": "2026-11-29T06:58:25Z",
       "archived": false,
       "createdAt": "2016-02-22T15:01:25Z",
       "latestTag": "v4.7.6"
@@ -461,13 +461,13 @@
       "latestTag": "v1.10.0"
     },
     "home-assistant/core": {
-      "pushedAt": "2026-11-28T15:07:55Z",
+      "pushedAt": "2026-11-29T15:12:01Z",
       "archived": false,
       "createdAt": "2013-09-17T07:29:48Z",
       "latestTag": "2026.11.3"
     },
     "outline/outline": {
-      "pushedAt": "2026-11-28T15:06:55Z",
+      "pushedAt": "2026-11-29T15:04:13Z",
       "archived": false,
       "createdAt": "2016-05-22T21:31:47Z",
       "latestTag": "v1.13.0"
@@ -485,43 +485,43 @@
       "latestTag": "0.15.1"
     },
     "n8n-io/n8n": {
-      "pushedAt": "2026-11-28T15:02:29Z",
+      "pushedAt": "2026-11-29T14:46:24Z",
       "archived": false,
       "createdAt": "2019-06-22T09:24:21Z",
       "latestTag": "n8n@2.49.8"
     },
     "rustdesk/rustdesk": {
-      "pushedAt": "2026-11-28T13:29:56Z",
+      "pushedAt": "2026-11-29T14:41:37Z",
       "archived": false,
       "createdAt": "2020-09-28T15:36:08Z",
       "latestTag": "1.5.3"
     },
     "grafana/grafana": {
-      "pushedAt": "2026-11-28T14:54:34Z",
+      "pushedAt": "2026-11-29T13:11:42Z",
       "archived": false,
       "createdAt": "2013-12-11T15:59:56Z",
       "latestTag": "v13.3.2"
     },
     "strapi/strapi": {
-      "pushedAt": "2026-11-28T10:37:33Z",
+      "pushedAt": "2026-11-28T23:30:44Z",
       "archived": false,
       "createdAt": "2015-09-30T15:34:48Z",
       "latestTag": "v5.64.0"
     },
     "apache/superset": {
-      "pushedAt": "2026-11-28T14:22:46Z",
+      "pushedAt": "2026-11-29T14:24:02Z",
       "archived": false,
       "createdAt": "2015-07-21T18:55:34Z",
       "latestTag": "6.1.0"
     },
     "TryGhost/Ghost": {
-      "pushedAt": "2026-11-28T14:20:54Z",
+      "pushedAt": "2026-11-29T00:44:00Z",
       "archived": false,
       "createdAt": "2013-05-04T11:09:13Z",
       "latestTag": "v6.79.0"
     },
     "appwrite/appwrite": {
-      "pushedAt": "2026-11-28T15:06:44Z",
+      "pushedAt": "2026-11-29T15:09:39Z",
       "archived": false,
       "createdAt": "2019-04-08T16:36:25Z",
       "latestTag": "2.7.4"
@@ -533,7 +533,7 @@
       "latestTag": "v1.58.0"
     },
     "VSCodium/vscodium": {
-      "pushedAt": "2026-10-31T02:11:53Z",
+      "pushedAt": "2026-11-29T10:07:23Z",
       "archived": false,
       "createdAt": "2018-08-13T14:26:58Z",
       "latestTag": "1.143.17232"
@@ -545,13 +545,13 @@
       "latestTag": "1.37.5"
     },
     "PostHog/posthog": {
-      "pushedAt": "2026-11-28T15:07:02Z",
+      "pushedAt": "2026-11-29T15:10:53Z",
       "archived": false,
       "createdAt": "2020-01-23T22:46:58Z",
       "latestTag": "desktop-v0.61.1144"
     },
     "umami-software/umami": {
-      "pushedAt": "2026-11-28T06:36:30Z",
+      "pushedAt": "2026-11-29T02:50:36Z",
       "archived": false,
       "createdAt": "2020-07-17T07:59:00Z",
       "latestTag": "v3.5.0"
@@ -563,7 +563,7 @@
       "latestTag": "v2.22.0"
     },
     "bram2w/baserow": {
-      "pushedAt": "2026-11-28T14:35:01Z",
+      "pushedAt": "2026-11-29T14:21:48Z",
       "archived": false,
       "createdAt": "2020-07-20T09:32:04Z",
       "latestTag": "2.4.3"
@@ -575,31 +575,31 @@
       "latestTag": "3.23.50"
     },
     "knadh/listmonk": {
-      "pushedAt": "2026-11-28T14:50:19Z",
+      "pushedAt": "2026-11-29T02:16:51Z",
       "archived": false,
       "createdAt": "2019-06-26T05:08:39Z",
-      "latestTag": "v7.0.0-beta.2"
+      "latestTag": "v7.0.0-beta.3"
     },
     "zadam/trilium": {
-      "pushedAt": "2026-11-28T09:20:25Z",
+      "pushedAt": "2026-11-29T14:16:25Z",
       "archived": false,
       "createdAt": "2017-05-23T00:30:20Z",
-      "latestTag": "v0.107.0"
+      "latestTag": "v0.108.0"
     },
     "taigaio/taiga-back": {
-      "pushedAt": "2026-11-26T12:45:31Z",
+      "pushedAt": "2026-11-29T00:19:42Z",
       "archived": false,
       "createdAt": "2021-04-14T12:18:59Z",
       "latestTag": null
     },
     "valkey-io/valkey": {
-      "pushedAt": "2026-11-28T02:15:37Z",
+      "pushedAt": "2026-11-29T09:10:06Z",
       "archived": false,
       "createdAt": "2024-03-22T00:42:17Z",
       "latestTag": "9.2.1"
     },
     "ollama/ollama": {
-      "pushedAt": "2026-11-28T04:13:22Z",
+      "pushedAt": "2026-11-29T04:18:31Z",
       "archived": false,
       "createdAt": "2023-06-26T19:39:32Z",
       "latestTag": "v0.40.19"
@@ -611,7 +611,7 @@
       "latestTag": "v0.13.5"
     },
     "qdrant/qdrant": {
-      "pushedAt": "2026-11-28T15:06:39Z",
+      "pushedAt": "2026-11-29T12:36:56Z",
       "archived": false,
       "createdAt": "2020-05-30T21:37:01Z",
       "latestTag": "v1.20.2"
@@ -623,7 +623,7 @@
       "latestTag": "1.5.9"
     },
     "netdata/netdata": {
-      "pushedAt": "2026-11-28T10:49:23Z",
+      "pushedAt": "2026-11-29T09:11:03Z",
       "archived": false,
       "createdAt": "2013-06-17T18:39:10Z",
       "latestTag": "v2.13.0"
@@ -635,25 +635,25 @@
       "latestTag": "v18.11.10"
     },
     "KDE/krita": {
-      "pushedAt": "2026-11-28T03:50:44Z",
+      "pushedAt": "2026-11-29T03:50:09Z",
       "archived": false,
       "createdAt": "2015-10-09T19:24:19Z",
       "latestTag": null
     },
     "blender/blender": {
-      "pushedAt": "2026-11-28T13:58:56Z",
+      "pushedAt": "2026-11-29T15:02:54Z",
       "archived": false,
       "createdAt": "2019-10-09T12:47:28Z",
       "latestTag": null
     },
     "obsproject/obs-studio": {
-      "pushedAt": "2026-11-28T10:02:26Z",
+      "pushedAt": "2026-11-29T00:47:03Z",
       "archived": false,
       "createdAt": "2013-10-01T02:40:31Z",
       "latestTag": "33.0.3"
     },
     "paperless-ngx/paperless-ngx": {
-      "pushedAt": "2026-11-28T12:17:23Z",
+      "pushedAt": "2026-11-29T12:17:15Z",
       "archived": false,
       "createdAt": "2022-02-12T21:56:52Z",
       "latestTag": "v3.5.1"
@@ -689,19 +689,19 @@
       "latestTag": "v2.11.9"
     },
     "woodpecker-ci/woodpecker": {
-      "pushedAt": "2026-11-28T10:18:35Z",
+      "pushedAt": "2026-11-29T06:08:02Z",
       "archived": false,
       "createdAt": "2019-04-03T18:06:38Z",
       "latestTag": "v3.21.0"
     },
     "windmill-labs/windmill": {
-      "pushedAt": "2026-11-28T14:12:56Z",
+      "pushedAt": "2026-11-29T14:12:16Z",
       "archived": false,
       "createdAt": "2022-05-05T02:21:17Z",
-      "latestTag": "v1.887.0"
+      "latestTag": "v1.889.1"
     },
     "pi-hole/pi-hole": {
-      "pushedAt": "2026-11-28T10:02:27Z",
+      "pushedAt": "2026-11-29T13:57:04Z",
       "archived": false,
       "createdAt": "2014-06-08T15:02:55Z",
       "latestTag": "v6.6"
@@ -713,19 +713,19 @@
       "latestTag": "v1.0.0"
     },
     "BookStackApp/BookStack": {
-      "pushedAt": "2026-11-28T11:52:11Z",
+      "pushedAt": "2026-11-29T04:31:17Z",
       "archived": false,
       "createdAt": "2015-08-29T10:26:44Z",
       "latestTag": "v26.09.3"
     },
     "RocketChat/Rocket.Chat": {
-      "pushedAt": "2026-11-28T04:10:33Z",
+      "pushedAt": "2026-11-29T07:14:59Z",
       "archived": false,
       "createdAt": "2015-05-19T07:36:09Z",
       "latestTag": "9.0.0"
     },
     "audacity/audacity": {
-      "pushedAt": "2026-11-27T17:19:33Z",
+      "pushedAt": "2026-11-29T12:18:32Z",
       "archived": false,
       "createdAt": "2015-03-26T10:46:17Z",
       "latestTag": "Audacity-4.0.2"
@@ -737,7 +737,7 @@
       "latestTag": "v26.11.15"
     },
     "caprover/caprover": {
-      "pushedAt": "2026-11-28T06:31:55Z",
+      "pushedAt": "2026-11-28T16:27:49Z",
       "archived": false,
       "createdAt": "2017-10-25T05:00:43Z",
       "latestTag": "v1.16.1"
@@ -757,10 +757,6 @@
   },
   "history": {
     "toeverything/AFFiNE": [
-      {
-        "date": "2026-10-30",
-        "stars": 73984
-      },
       {
         "date": "2026-10-31",
         "stars": 74012
@@ -876,13 +872,13 @@
       {
         "date": "2026-11-28",
         "stars": 79726
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 80164
       }
     ],
     "usebruno/bruno": [
-      {
-        "date": "2026-10-30",
-        "stars": 47947
-      },
       {
         "date": "2026-10-31",
         "stars": 47960
@@ -998,13 +994,13 @@
       {
         "date": "2026-11-28",
         "stars": 48626
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 48637
       }
     ],
     "penpot/penpot": [
-      {
-        "date": "2026-10-30",
-        "stars": 61869
-      },
       {
         "date": "2026-10-31",
         "stars": 61908
@@ -1120,13 +1116,13 @@
       {
         "date": "2026-11-28",
         "stars": 62859
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 62892
       }
     ],
     "zulip/zulip": [
-      {
-        "date": "2026-10-30",
-        "stars": 26139
-      },
       {
         "date": "2026-10-31",
         "stars": 26145
@@ -1242,13 +1238,13 @@
       {
         "date": "2026-11-28",
         "stars": 26323
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 26333
       }
     ],
     "LibreOffice/core": [
-      {
-        "date": "2026-10-30",
-        "stars": 4582
-      },
       {
         "date": "2026-10-31",
         "stars": 4585
@@ -1364,13 +1360,13 @@
       {
         "date": "2026-11-28",
         "stars": 4717
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 4720
       }
     ],
     "GNOME/gimp": [
-      {
-        "date": "2026-10-30",
-        "stars": 6556
-      },
       {
         "date": "2026-10-31",
         "stars": 6557
@@ -1486,13 +1482,13 @@
       {
         "date": "2026-11-28",
         "stars": 6633
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 6634
       }
     ],
     "Inkscape/inkscape": [
-      {
-        "date": "2026-10-30",
-        "stars": 4072
-      },
       {
         "date": "2026-10-31",
         "stars": 4074
@@ -1608,13 +1604,13 @@
       {
         "date": "2026-11-28",
         "stars": 4169
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 4170
       }
     ],
     "nextcloud/server": [
-      {
-        "date": "2026-10-30",
-        "stars": 37354
-      },
       {
         "date": "2026-10-31",
         "stars": 37369
@@ -1730,13 +1726,13 @@
       {
         "date": "2026-11-28",
         "stars": 37663
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 37678
       }
     ],
     "bitwarden/clients": [
-      {
-        "date": "2026-10-30",
-        "stars": 14103
-      },
       {
         "date": "2026-10-31",
         "stars": 14119
@@ -1852,13 +1848,13 @@
       {
         "date": "2026-11-28",
         "stars": 14351
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 14354
       }
     ],
     "keepassxreboot/keepassxc": [
-      {
-        "date": "2026-10-30",
-        "stars": 29615
-      },
       {
         "date": "2026-10-31",
         "stars": 29635
@@ -1974,13 +1970,13 @@
       {
         "date": "2026-11-28",
         "stars": 30251
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 30272
       }
     ],
     "jitsi/jitsi-meet": [
-      {
-        "date": "2026-10-30",
-        "stars": 30167
-      },
       {
         "date": "2026-10-31",
         "stars": 30170
@@ -2096,13 +2092,13 @@
       {
         "date": "2026-11-28",
         "stars": 30311
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 30325
       }
     ],
     "mattermost/focalboard": [
-      {
-        "date": "2026-10-30",
-        "stars": 26533
-      },
       {
         "date": "2026-10-31",
         "stars": 26533
@@ -2218,13 +2214,13 @@
       {
         "date": "2026-11-28",
         "stars": 26571
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 26576
       }
     ],
     "makeplane/plane": [
-      {
-        "date": "2026-10-30",
-        "stars": 61728
-      },
       {
         "date": "2026-10-31",
         "stars": 61766
@@ -2340,13 +2336,13 @@
       {
         "date": "2026-11-28",
         "stars": 63309
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 63365
       }
     ],
     "wekan/wekan": [
-      {
-        "date": "2026-10-30",
-        "stars": 21146
-      },
       {
         "date": "2026-10-31",
         "stars": 21146
@@ -2462,13 +2458,13 @@
       {
         "date": "2026-11-28",
         "stars": 21179
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 21179
       }
     ],
     "nocodb/nocodb": [
-      {
-        "date": "2026-10-30",
-        "stars": 65393
-      },
       {
         "date": "2026-10-31",
         "stars": 65396
@@ -2584,13 +2580,13 @@
       {
         "date": "2026-11-28",
         "stars": 65633
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 65651
       }
     ],
     "excalidraw/excalidraw": [
-      {
-        "date": "2026-10-30",
-        "stars": 134847
-      },
       {
         "date": "2026-10-31",
         "stars": 134906
@@ -2706,13 +2702,13 @@
       {
         "date": "2026-11-28",
         "stars": 136445
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 136490
       }
     ],
     "languagetool-org/languagetool": [
-      {
-        "date": "2026-10-30",
-        "stars": 15218
-      },
       {
         "date": "2026-10-31",
         "stars": 15223
@@ -2828,13 +2824,13 @@
       {
         "date": "2026-11-28",
         "stars": 15312
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 15315
       }
     ],
     "KDE/kdenlive": [
-      {
-        "date": "2026-10-30",
-        "stars": 6002
-      },
       {
         "date": "2026-10-31",
         "stars": 6011
@@ -2950,13 +2946,13 @@
       {
         "date": "2026-11-28",
         "stars": 6211
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 6220
       }
     ],
     "metabase/metabase": [
-      {
-        "date": "2026-10-30",
-        "stars": 50005
-      },
       {
         "date": "2026-10-31",
         "stars": 50048
@@ -3072,13 +3068,13 @@
       {
         "date": "2026-11-28",
         "stars": 50645
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 50664
       }
     ],
     "supabase/supabase": [
-      {
-        "date": "2026-10-30",
-        "stars": 114338
-      },
       {
         "date": "2026-10-31",
         "stars": 114375
@@ -3194,13 +3190,13 @@
       {
         "date": "2026-11-28",
         "stars": 115494
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 115613
       }
     ],
     "goauthentik/authentik": [
-      {
-        "date": "2026-10-30",
-        "stars": 26177
-      },
       {
         "date": "2026-10-31",
         "stars": 26180
@@ -3316,13 +3312,13 @@
       {
         "date": "2026-11-28",
         "stars": 26504
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 26508
       }
     ],
     "coollabsio/coolify": [
-      {
-        "date": "2026-10-30",
-        "stars": 65302
-      },
       {
         "date": "2026-10-31",
         "stars": 65343
@@ -3438,13 +3434,13 @@
       {
         "date": "2026-11-28",
         "stars": 67071
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 67255
       }
     ],
     "go-vikunja/vikunja": [
-      {
-        "date": "2026-10-30",
-        "stars": 5912
-      },
       {
         "date": "2026-10-31",
         "stars": 5919
@@ -3560,13 +3556,13 @@
       {
         "date": "2026-11-28",
         "stars": 6199
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 6207
       }
     ],
     "navidrome/navidrome": [
-      {
-        "date": "2026-10-30",
-        "stars": 24440
-      },
       {
         "date": "2026-10-31",
         "stars": 24455
@@ -3682,13 +3678,13 @@
       {
         "date": "2026-11-28",
         "stars": 24997
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 25045
       }
     ],
     "opf/openproject": [
-      {
-        "date": "2026-10-30",
-        "stars": 16835
-      },
       {
         "date": "2026-10-31",
         "stars": 16870
@@ -3804,13 +3800,13 @@
       {
         "date": "2026-11-28",
         "stars": 17817
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 17845
       }
     ],
     "laurent22/joplin": [
-      {
-        "date": "2026-10-30",
-        "stars": 56940
-      },
       {
         "date": "2026-10-31",
         "stars": 56956
@@ -3926,13 +3922,13 @@
       {
         "date": "2026-11-28",
         "stars": 57397
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 57415
       }
     ],
     "darktable-org/darktable": [
-      {
-        "date": "2026-10-30",
-        "stars": 13358
-      },
       {
         "date": "2026-10-31",
         "stars": 13364
@@ -4048,13 +4044,13 @@
       {
         "date": "2026-11-28",
         "stars": 13521
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 13527
       }
     ],
     "containers/podman-desktop": [
-      {
-        "date": "2026-10-30",
-        "stars": 8115
-      },
       {
         "date": "2026-10-31",
         "stars": 8118
@@ -4170,13 +4166,13 @@
       {
         "date": "2026-11-28",
         "stars": 8219
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 8223
       }
     ],
     "immich-app/immich": [
-      {
-        "date": "2026-10-30",
-        "stars": 117676
-      },
       {
         "date": "2026-10-31",
         "stars": 117782
@@ -4292,13 +4288,13 @@
       {
         "date": "2026-11-28",
         "stars": 120325
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 120434
       }
     ],
     "jellyfin/jellyfin": [
-      {
-        "date": "2026-10-30",
-        "stars": 58812
-      },
       {
         "date": "2026-10-31",
         "stars": 58854
@@ -4414,13 +4410,13 @@
       {
         "date": "2026-11-28",
         "stars": 59848
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 59887
       }
     ],
     "calcom/cal.com": [
-      {
-        "date": "2026-10-30",
-        "stars": 49545
-      },
       {
         "date": "2026-10-31",
         "stars": 49584
@@ -4536,13 +4532,13 @@
       {
         "date": "2026-11-28",
         "stars": 50456
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 50479
       }
     ],
     "Stirling-Tools/Stirling-PDF": [
-      {
-        "date": "2026-10-30",
-        "stars": 95405
-      },
       {
         "date": "2026-10-31",
         "stars": 95448
@@ -4658,13 +4654,13 @@
       {
         "date": "2026-11-28",
         "stars": 97651
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 97694
       }
     ],
     "activepieces/activepieces": [
-      {
-        "date": "2026-10-30",
-        "stars": 25292
-      },
       {
         "date": "2026-10-31",
         "stars": 25306
@@ -4780,13 +4776,13 @@
       {
         "date": "2026-11-28",
         "stars": 25767
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 25783
       }
     ],
     "twentyhq/twenty": [
-      {
-        "date": "2026-10-30",
-        "stars": 60134
-      },
       {
         "date": "2026-10-31",
         "stars": 60203
@@ -4902,13 +4898,13 @@
       {
         "date": "2026-11-28",
         "stars": 61597
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 61645
       }
     ],
     "matomo-org/matomo": [
-      {
-        "date": "2026-10-30",
-        "stars": 21987
-      },
       {
         "date": "2026-10-31",
         "stars": 21990
@@ -5024,13 +5020,13 @@
       {
         "date": "2026-11-28",
         "stars": 22071
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 22073
       }
     ],
     "haiwen/seafile": [
-      {
-        "date": "2026-10-30",
-        "stars": 15405
-      },
       {
         "date": "2026-10-31",
         "stars": 15406
@@ -5146,13 +5142,13 @@
       {
         "date": "2026-11-28",
         "stars": 15506
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 15505
       }
     ],
     "keycloak/keycloak": [
-      {
-        "date": "2026-10-30",
-        "stars": 37608
-      },
       {
         "date": "2026-10-31",
         "stars": 37618
@@ -5268,13 +5264,13 @@
       {
         "date": "2026-11-28",
         "stars": 38106
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 38120
       }
     ],
     "minio/minio": [
-      {
-        "date": "2026-10-30",
-        "stars": 61295
-      },
       {
         "date": "2026-10-31",
         "stars": 61293
@@ -5390,13 +5386,13 @@
       {
         "date": "2026-11-28",
         "stars": 61263
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 61272
       }
     ],
     "dokku/dokku": [
-      {
-        "date": "2026-10-30",
-        "stars": 32212
-      },
       {
         "date": "2026-10-31",
         "stars": 32217
@@ -5512,13 +5508,13 @@
       {
         "date": "2026-11-28",
         "stars": 32238
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 32241
       }
     ],
     "louislam/uptime-kuma": [
-      {
-        "date": "2026-10-30",
-        "stars": 93097
-      },
       {
         "date": "2026-10-31",
         "stars": 93120
@@ -5634,13 +5630,13 @@
       {
         "date": "2026-11-28",
         "stars": 94988
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 95025
       }
     ],
     "revoltchat/backend": [
-      {
-        "date": "2026-10-30",
-        "stars": 3426
-      },
       {
         "date": "2026-10-31",
         "stars": 3432
@@ -5756,13 +5752,13 @@
       {
         "date": "2026-11-28",
         "stars": 3489
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 3491
       }
     ],
     "element-hq/element-web": [
-      {
-        "date": "2026-10-30",
-        "stars": 13631
-      },
       {
         "date": "2026-10-31",
         "stars": 13635
@@ -5878,13 +5874,13 @@
       {
         "date": "2026-11-28",
         "stars": 13686
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 13686
       }
     ],
     "mautic/mautic": [
-      {
-        "date": "2026-10-30",
-        "stars": 10878
-      },
       {
         "date": "2026-10-31",
         "stars": 10883
@@ -6000,13 +5996,13 @@
       {
         "date": "2026-11-28",
         "stars": 11132
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 11141
       }
     ],
     "writefreely/writefreely": [
-      {
-        "date": "2026-10-30",
-        "stars": 5281
-      },
       {
         "date": "2026-10-31",
         "stars": 5283
@@ -6122,13 +6118,13 @@
       {
         "date": "2026-11-28",
         "stars": 5298
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 5299
       }
     ],
     "formbricks/formbricks": [
-      {
-        "date": "2026-10-30",
-        "stars": 13192
-      },
       {
         "date": "2026-10-31",
         "stars": 13200
@@ -6244,13 +6240,13 @@
       {
         "date": "2026-11-28",
         "stars": 13311
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 13319
       }
     ],
     "LimeSurvey/LimeSurvey": [
-      {
-        "date": "2026-10-30",
-        "stars": 3785
-      },
       {
         "date": "2026-10-31",
         "stars": 3786
@@ -6366,13 +6362,13 @@
       {
         "date": "2026-11-28",
         "stars": 3807
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 3808
       }
     ],
     "Chocobozzz/PeerTube": [
-      {
-        "date": "2026-10-30",
-        "stars": 15376
-      },
       {
         "date": "2026-10-31",
         "stars": 15378
@@ -6488,13 +6484,13 @@
       {
         "date": "2026-11-28",
         "stars": 15440
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 15440
       }
     ],
     "NatronGitHub/Natron": [
-      {
-        "date": "2026-10-30",
-        "stars": 5619
-      },
       {
         "date": "2026-10-31",
         "stars": 5623
@@ -6610,13 +6606,13 @@
       {
         "date": "2026-11-28",
         "stars": 5781
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 5786
       }
     ],
     "FreeCAD/freecad": [
-      {
-        "date": "2026-10-30",
-        "stars": 34951
-      },
       {
         "date": "2026-10-31",
         "stars": 34985
@@ -6732,13 +6728,13 @@
       {
         "date": "2026-11-28",
         "stars": 35854
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 35872
       }
     ],
     "JuliaLang/julia": [
-      {
-        "date": "2026-10-30",
-        "stars": 49226
-      },
       {
         "date": "2026-10-31",
         "stars": 49230
@@ -6854,13 +6850,13 @@
       {
         "date": "2026-11-28",
         "stars": 49310
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 49311
       }
     ],
     "chatwoot/chatwoot": [
-      {
-        "date": "2026-10-30",
-        "stars": 38613
-      },
       {
         "date": "2026-10-31",
         "stars": 38666
@@ -6976,13 +6972,13 @@
       {
         "date": "2026-11-28",
         "stars": 40717
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 40771
       }
     ],
     "zammad/zammad": [
-      {
-        "date": "2026-10-30",
-        "stars": 6057
-      },
       {
         "date": "2026-10-31",
         "stars": 6059
@@ -7098,13 +7094,13 @@
       {
         "date": "2026-11-28",
         "stars": 6157
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 6158
       }
     ],
     "akaunting/akaunting": [
-      {
-        "date": "2026-10-30",
-        "stars": 10253
-      },
       {
         "date": "2026-10-31",
         "stars": 10257
@@ -7220,13 +7216,13 @@
       {
         "date": "2026-11-28",
         "stars": 10353
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 10353
       }
     ],
     "medusajs/medusa": [
-      {
-        "date": "2026-10-30",
-        "stars": 37010
-      },
       {
         "date": "2026-10-31",
         "stars": 37026
@@ -7342,13 +7338,13 @@
       {
         "date": "2026-11-28",
         "stars": 37480
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 37500
       }
     ],
     "logseq/logseq": [
-      {
-        "date": "2026-10-30",
-        "stars": 45420
-      },
       {
         "date": "2026-10-31",
         "stars": 45436
@@ -7464,13 +7460,13 @@
       {
         "date": "2026-11-28",
         "stars": 45738
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 45749
       }
     ],
     "getlago/lago": [
-      {
-        "date": "2026-10-30",
-        "stars": 10725
-      },
       {
         "date": "2026-10-31",
         "stars": 10733
@@ -7586,13 +7582,13 @@
       {
         "date": "2026-11-28",
         "stars": 10933
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 10937
       }
     ],
     "mastodon/mastodon": [
-      {
-        "date": "2026-10-30",
-        "stars": 50466
-      },
       {
         "date": "2026-10-31",
         "stars": 50464
@@ -7708,13 +7704,13 @@
       {
         "date": "2026-11-28",
         "stars": 50576
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 50591
       }
     ],
     "LibreTranslate/LibreTranslate": [
-      {
-        "date": "2026-10-30",
-        "stars": 17229
-      },
       {
         "date": "2026-10-31",
         "stars": 17231
@@ -7830,13 +7826,13 @@
       {
         "date": "2026-11-28",
         "stars": 17870
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 17882
       }
     ],
     "home-assistant/core": [
-      {
-        "date": "2026-10-30",
-        "stars": 91842
-      },
       {
         "date": "2026-10-31",
         "stars": 91868
@@ -7952,13 +7948,13 @@
       {
         "date": "2026-11-28",
         "stars": 92496
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 92525
       }
     ],
     "outline/outline": [
-      {
-        "date": "2026-10-30",
-        "stars": 41117
-      },
       {
         "date": "2026-10-31",
         "stars": 41125
@@ -8074,13 +8070,13 @@
       {
         "date": "2026-11-28",
         "stars": 41406
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 41412
       }
     ],
     "SigNoz/signoz": [
-      {
-        "date": "2026-10-30",
-        "stars": 32477
-      },
       {
         "date": "2026-10-31",
         "stars": 32490
@@ -8196,13 +8192,13 @@
       {
         "date": "2026-11-28",
         "stars": 32752
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 32757
       }
     ],
     "AppFlowy-IO/AppFlowy": [
-      {
-        "date": "2026-10-30",
-        "stars": 77982
-      },
       {
         "date": "2026-10-31",
         "stars": 78027
@@ -8318,13 +8314,13 @@
       {
         "date": "2026-11-28",
         "stars": 79702
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 79749
       }
     ],
     "n8n-io/n8n": [
-      {
-        "date": "2026-10-30",
-        "stars": 209105
-      },
       {
         "date": "2026-10-31",
         "stars": 209185
@@ -8440,13 +8436,13 @@
       {
         "date": "2026-11-28",
         "stars": 212356
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 212449
       }
     ],
     "rustdesk/rustdesk": [
-      {
-        "date": "2026-10-30",
-        "stars": 127571
-      },
       {
         "date": "2026-10-31",
         "stars": 127677
@@ -8562,13 +8558,13 @@
       {
         "date": "2026-11-28",
         "stars": 131910
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 132034
       }
     ],
     "grafana/grafana": [
-      {
-        "date": "2026-10-30",
-        "stars": 77583
-      },
       {
         "date": "2026-10-31",
         "stars": 77593
@@ -8684,13 +8680,13 @@
       {
         "date": "2026-11-28",
         "stars": 78225
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 78319
       }
     ],
     "strapi/strapi": [
-      {
-        "date": "2026-10-30",
-        "stars": 73403
-      },
       {
         "date": "2026-10-31",
         "stars": 73415
@@ -8806,13 +8802,13 @@
       {
         "date": "2026-11-28",
         "stars": 73583
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 73593
       }
     ],
     "apache/superset": [
-      {
-        "date": "2026-10-30",
-        "stars": 75365
-      },
       {
         "date": "2026-10-31",
         "stars": 75381
@@ -8928,13 +8924,13 @@
       {
         "date": "2026-11-28",
         "stars": 75721
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 75736
       }
     ],
     "TryGhost/Ghost": [
-      {
-        "date": "2026-10-30",
-        "stars": 55634
-      },
       {
         "date": "2026-10-31",
         "stars": 55644
@@ -9050,13 +9046,13 @@
       {
         "date": "2026-11-28",
         "stars": 55949
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 55950
       }
     ],
     "appwrite/appwrite": [
-      {
-        "date": "2026-10-30",
-        "stars": 57798
-      },
       {
         "date": "2026-10-31",
         "stars": 57803
@@ -9172,13 +9168,13 @@
       {
         "date": "2026-11-28",
         "stars": 58603
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 58636
       }
     ],
     "meilisearch/meilisearch": [
-      {
-        "date": "2026-10-30",
-        "stars": 59718
-      },
       {
         "date": "2026-10-31",
         "stars": 59728
@@ -9294,13 +9290,13 @@
       {
         "date": "2026-11-28",
         "stars": 60030
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 60044
       }
     ],
     "VSCodium/vscodium": [
-      {
-        "date": "2026-10-30",
-        "stars": 33876
-      },
       {
         "date": "2026-10-31",
         "stars": 33893
@@ -9416,13 +9412,13 @@
       {
         "date": "2026-11-28",
         "stars": 34308
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 34325
       }
     ],
     "dani-garcia/vaultwarden": [
-      {
-        "date": "2026-10-30",
-        "stars": 69933
-      },
       {
         "date": "2026-10-31",
         "stars": 69978
@@ -9538,13 +9534,13 @@
       {
         "date": "2026-11-28",
         "stars": 71760
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 71806
       }
     ],
     "PostHog/posthog": [
-      {
-        "date": "2026-10-30",
-        "stars": 40517
-      },
       {
         "date": "2026-10-31",
         "stars": 40546
@@ -9660,13 +9656,13 @@
       {
         "date": "2026-11-28",
         "stars": 41217
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 41233
       }
     ],
     "umami-software/umami": [
-      {
-        "date": "2026-10-30",
-        "stars": 39796
-      },
       {
         "date": "2026-10-31",
         "stars": 39823
@@ -9782,13 +9778,13 @@
       {
         "date": "2026-11-28",
         "stars": 40455
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 40478
       }
     ],
     "documenso/documenso": [
-      {
-        "date": "2026-10-30",
-        "stars": 15611
-      },
       {
         "date": "2026-10-31",
         "stars": 15619
@@ -9904,13 +9900,13 @@
       {
         "date": "2026-11-28",
         "stars": 15942
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 15951
       }
     ],
     "bram2w/baserow": [
-      {
-        "date": "2026-10-30",
-        "stars": 6242
-      },
       {
         "date": "2026-10-31",
         "stars": 6247
@@ -10026,13 +10022,13 @@
       {
         "date": "2026-11-28",
         "stars": 6399
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 6404
       }
     ],
     "saleor/saleor": [
-      {
-        "date": "2026-10-30",
-        "stars": 23490
-      },
       {
         "date": "2026-10-31",
         "stars": 23495
@@ -10148,13 +10144,13 @@
       {
         "date": "2026-11-28",
         "stars": 23618
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 23619
       }
     ],
     "knadh/listmonk": [
-      {
-        "date": "2026-10-30",
-        "stars": 24067
-      },
       {
         "date": "2026-10-31",
         "stars": 24092
@@ -10270,13 +10266,13 @@
       {
         "date": "2026-11-28",
         "stars": 24500
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 24510
       }
     ],
     "zadam/trilium": [
-      {
-        "date": "2026-10-30",
-        "stars": 38624
-      },
       {
         "date": "2026-10-31",
         "stars": 38629
@@ -10392,13 +10388,13 @@
       {
         "date": "2026-11-28",
         "stars": 39121
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 39141
       }
     ],
     "taigaio/taiga-back": [
-      {
-        "date": "2026-10-30",
-        "stars": 858
-      },
       {
         "date": "2026-10-31",
         "stars": 858
@@ -10514,13 +10510,13 @@
       {
         "date": "2026-11-28",
         "stars": 858
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 858
       }
     ],
     "valkey-io/valkey": [
-      {
-        "date": "2026-10-30",
-        "stars": 27563
-      },
       {
         "date": "2026-10-31",
         "stars": 27568
@@ -10636,13 +10632,13 @@
       {
         "date": "2026-11-28",
         "stars": 27916
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 27922
       }
     ],
     "ollama/ollama": [
-      {
-        "date": "2026-10-30",
-        "stars": 185331
-      },
       {
         "date": "2026-10-31",
         "stars": 185432
@@ -10758,13 +10754,13 @@
       {
         "date": "2026-11-28",
         "stars": 188387
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 188497
       }
     ],
     "open-webui/open-webui": [
-      {
-        "date": "2026-10-30",
-        "stars": 157244
-      },
       {
         "date": "2026-10-31",
         "stars": 157349
@@ -10880,13 +10876,13 @@
       {
         "date": "2026-11-28",
         "stars": 159723
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 159797
       }
     ],
     "qdrant/qdrant": [
-      {
-        "date": "2026-10-30",
-        "stars": 35333
-      },
       {
         "date": "2026-10-31",
         "stars": 35346
@@ -11002,13 +10998,13 @@
       {
         "date": "2026-11-28",
         "stars": 35752
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 35761
       }
     ],
     "chroma-core/chroma": [
-      {
-        "date": "2026-10-30",
-        "stars": 29609
-      },
       {
         "date": "2026-10-31",
         "stars": 29614
@@ -11124,13 +11120,13 @@
       {
         "date": "2026-11-28",
         "stars": 29800
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 29803
       }
     ],
     "netdata/netdata": [
-      {
-        "date": "2026-10-30",
-        "stars": 81221
-      },
       {
         "date": "2026-10-31",
         "stars": 81231
@@ -11246,13 +11242,13 @@
       {
         "date": "2026-11-28",
         "stars": 81674
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 81690
       }
     ],
     "gravitational/teleport": [
-      {
-        "date": "2026-10-30",
-        "stars": 21050
-      },
       {
         "date": "2026-10-31",
         "stars": 21055
@@ -11368,13 +11364,13 @@
       {
         "date": "2026-11-28",
         "stars": 21153
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 21154
       }
     ],
     "KDE/krita": [
-      {
-        "date": "2026-10-30",
-        "stars": 10667
-      },
       {
         "date": "2026-10-31",
         "stars": 10670
@@ -11490,13 +11486,13 @@
       {
         "date": "2026-11-28",
         "stars": 10830
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 10838
       }
     ],
     "blender/blender": [
-      {
-        "date": "2026-10-30",
-        "stars": 21431
-      },
       {
         "date": "2026-10-31",
         "stars": 21459
@@ -11612,13 +11608,13 @@
       {
         "date": "2026-11-28",
         "stars": 22657
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 22783
       }
     ],
     "obsproject/obs-studio": [
-      {
-        "date": "2026-10-30",
-        "stars": 78608
-      },
       {
         "date": "2026-10-31",
         "stars": 78679
@@ -11734,13 +11730,13 @@
       {
         "date": "2026-11-28",
         "stars": 80159
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 80218
       }
     ],
     "paperless-ngx/paperless-ngx": [
-      {
-        "date": "2026-10-30",
-        "stars": 47355
-      },
       {
         "date": "2026-10-31",
         "stars": 47428
@@ -11856,13 +11852,13 @@
       {
         "date": "2026-11-28",
         "stars": 48735
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 48776
       }
     ],
     "mattermost/mattermost": [
-      {
-        "date": "2026-10-30",
-        "stars": 39470
-      },
       {
         "date": "2026-10-31",
         "stars": 39486
@@ -11978,13 +11974,13 @@
       {
         "date": "2026-11-28",
         "stars": 39728
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 39739
       }
     ],
     "pocketbase/pocketbase": [
-      {
-        "date": "2026-10-30",
-        "stars": 61627
-      },
       {
         "date": "2026-10-31",
         "stars": 61625
@@ -12100,13 +12096,13 @@
       {
         "date": "2026-11-28",
         "stars": 61593
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 61601
       }
     ],
     "typesense/typesense": [
-      {
-        "date": "2026-10-30",
-        "stars": 27064
-      },
       {
         "date": "2026-10-31",
         "stars": 27067
@@ -12222,13 +12218,13 @@
       {
         "date": "2026-11-28",
         "stars": 27184
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 27188
       }
     ],
     "NginxProxyManager/nginx-proxy-manager": [
-      {
-        "date": "2026-10-30",
-        "stars": 34587
-      },
       {
         "date": "2026-10-31",
         "stars": 34593
@@ -12344,13 +12340,13 @@
       {
         "date": "2026-11-28",
         "stars": 34916
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 34919
       }
     ],
     "caddyserver/caddy": [
-      {
-        "date": "2026-10-30",
-        "stars": 78562
-      },
       {
         "date": "2026-10-31",
         "stars": 78592
@@ -12466,13 +12462,13 @@
       {
         "date": "2026-11-28",
         "stars": 79664
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 79704
       }
     ],
     "woodpecker-ci/woodpecker": [
-      {
-        "date": "2026-10-30",
-        "stars": 8074
-      },
       {
         "date": "2026-10-31",
         "stars": 8079
@@ -12588,13 +12584,13 @@
       {
         "date": "2026-11-28",
         "stars": 8298
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 8302
       }
     ],
     "windmill-labs/windmill": [
-      {
-        "date": "2026-10-30",
-        "stars": 18322
-      },
       {
         "date": "2026-10-31",
         "stars": 18332
@@ -12710,13 +12706,13 @@
       {
         "date": "2026-11-28",
         "stars": 18752
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 18768
       }
     ],
     "pi-hole/pi-hole": [
-      {
-        "date": "2026-10-30",
-        "stars": 61570
-      },
       {
         "date": "2026-10-31",
         "stars": 61587
@@ -12832,13 +12828,13 @@
       {
         "date": "2026-11-28",
         "stars": 62267
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 62285
       }
     ],
     "AdguardTeam/AdGuardHome": [
-      {
-        "date": "2026-10-30",
-        "stars": 37935
-      },
       {
         "date": "2026-10-31",
         "stars": 37999
@@ -12954,13 +12950,13 @@
       {
         "date": "2026-11-28",
         "stars": 38908
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 38934
       }
     ],
     "BookStackApp/BookStack": [
-      {
-        "date": "2026-10-30",
-        "stars": 19116
-      },
       {
         "date": "2026-10-31",
         "stars": 19117
@@ -13076,13 +13072,13 @@
       {
         "date": "2026-11-28",
         "stars": 19156
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 19158
       }
     ],
     "RocketChat/Rocket.Chat": [
-      {
-        "date": "2026-10-30",
-        "stars": 46353
-      },
       {
         "date": "2026-10-31",
         "stars": 46353
@@ -13198,13 +13194,13 @@
       {
         "date": "2026-11-28",
         "stars": 46494
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 46510
       }
     ],
     "audacity/audacity": [
-      {
-        "date": "2026-10-30",
-        "stars": 18877
-      },
       {
         "date": "2026-10-31",
         "stars": 18891
@@ -13320,13 +13316,13 @@
       {
         "date": "2026-11-28",
         "stars": 19208
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 19216
       }
     ],
     "mltframework/shotcut": [
-      {
-        "date": "2026-10-30",
-        "stars": 15539
-      },
       {
         "date": "2026-10-31",
         "stars": 15544
@@ -13442,13 +13438,13 @@
       {
         "date": "2026-11-28",
         "stars": 15819
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 15827
       }
     ],
     "caprover/caprover": [
-      {
-        "date": "2026-10-30",
-        "stars": 15195
-      },
       {
         "date": "2026-10-31",
         "stars": 15195
@@ -13564,13 +13560,13 @@
       {
         "date": "2026-11-28",
         "stars": 15209
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 15209
       }
     ],
     "k3s-io/k3s": [
-      {
-        "date": "2026-10-30",
-        "stars": 34283
-      },
       {
         "date": "2026-10-31",
         "stars": 34291
@@ -13686,13 +13682,13 @@
       {
         "date": "2026-11-28",
         "stars": 34553
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 34568
       }
     ],
     "cryptpad/cryptpad": [
-      {
-        "date": "2026-10-30",
-        "stars": 8031
-      },
       {
         "date": "2026-10-31",
         "stars": 8033
@@ -13808,6 +13804,10 @@
       {
         "date": "2026-11-28",
         "stars": 8109
+      },
+      {
+        "date": "2026-11-29",
+        "stars": 8112
       }
     ]
   },
@@ -13868,6 +13868,10 @@
       {
         "date": "2026-11-23",
         "docker": 1046993207
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 1048988726
       }
     ],
     "jitsi/jitsi-meet": [
@@ -13926,6 +13930,10 @@
       {
         "date": "2026-11-23",
         "docker": 29698156
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 29724562
       }
     ],
     "mattermost/focalboard": [
@@ -13984,6 +13992,10 @@
       {
         "date": "2026-11-23",
         "docker": 2929905
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 2939607
       }
     ],
     "wekan/wekan": [
@@ -14042,6 +14054,10 @@
       {
         "date": "2026-11-23",
         "docker": 37248150
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 37278995
       }
     ],
     "nocodb/nocodb": [
@@ -14100,6 +14116,10 @@
       {
         "date": "2026-11-23",
         "docker": 23681969
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 23848478
       }
     ],
     "metabase/metabase": [
@@ -14158,6 +14178,10 @@
       {
         "date": "2026-11-23",
         "docker": 280938529
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 281693039
       }
     ],
     "coollabsio/coolify": [
@@ -14216,6 +14240,10 @@
       {
         "date": "2026-11-23",
         "docker": 5310777
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 5892482
       }
     ],
     "go-vikunja/vikunja": [
@@ -14274,6 +14302,10 @@
       {
         "date": "2026-11-23",
         "docker": 13925964
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 14236213
       }
     ],
     "navidrome/navidrome": [
@@ -14332,6 +14364,10 @@
       {
         "date": "2026-11-23",
         "docker": 64963949
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 65995075
       }
     ],
     "opf/openproject": [
@@ -14390,6 +14426,10 @@
       {
         "date": "2026-11-23",
         "docker": 6411498
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 6547272
       }
     ],
     "laurent22/joplin": [
@@ -14448,6 +14488,10 @@
       {
         "date": "2026-11-23",
         "npm": 9990
+      },
+      {
+        "date": "2026-11-29",
+        "npm": 10597
       }
     ],
     "jellyfin/jellyfin": [
@@ -14506,6 +14550,10 @@
       {
         "date": "2026-11-23",
         "docker": 473340764
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 478477772
       }
     ],
     "calcom/cal.com": [
@@ -14564,6 +14612,10 @@
       {
         "date": "2026-11-23",
         "docker": 5433762
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 5480402
       }
     ],
     "activepieces/activepieces": [
@@ -14622,6 +14674,10 @@
       {
         "date": "2026-11-23",
         "docker": 2459823
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 2491219
       }
     ],
     "matomo-org/matomo": [
@@ -14680,6 +14736,10 @@
       {
         "date": "2026-11-23",
         "docker": 141013914
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 141273736
       }
     ],
     "minio/minio": [
@@ -14744,6 +14804,10 @@
       {
         "date": "2026-11-23",
         "docker": 447675
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 449443
       }
     ],
     "louislam/uptime-kuma": [
@@ -14802,6 +14866,10 @@
       {
         "date": "2026-11-23",
         "docker": 208349335
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 210855194
       }
     ],
     "element-hq/element-web": [
@@ -14894,6 +14962,10 @@
       {
         "date": "2026-11-23",
         "docker": 17488301
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 17597734
       }
     ],
     "writefreely/writefreely": [
@@ -14952,6 +15024,10 @@
       {
         "date": "2026-11-23",
         "docker": 363320
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 364115
       }
     ],
     "Chocobozzz/PeerTube": [
@@ -15010,6 +15086,10 @@
       {
         "date": "2026-11-23",
         "docker": 7783272
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 7819341
       }
     ],
     "chatwoot/chatwoot": [
@@ -15068,6 +15148,10 @@
       {
         "date": "2026-11-23",
         "docker": 11744471
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 11866415
       }
     ],
     "zammad/zammad": [
@@ -15126,6 +15210,10 @@
       {
         "date": "2026-11-23",
         "docker": 4503180
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 4512551
       }
     ],
     "akaunting/akaunting": [
@@ -15184,6 +15272,10 @@
       {
         "date": "2026-11-23",
         "docker": 1938818
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 1947099
       }
     ],
     "medusajs/medusa": [
@@ -15242,6 +15334,10 @@
       {
         "date": "2026-11-23",
         "npm": 1425752
+      },
+      {
+        "date": "2026-11-29",
+        "npm": 1514706
       }
     ],
     "mastodon/mastodon": [
@@ -15300,6 +15396,10 @@
       {
         "date": "2026-11-23",
         "docker": 20454192
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 20466744
       }
     ],
     "LibreTranslate/LibreTranslate": [
@@ -15358,6 +15458,10 @@
       {
         "date": "2026-11-23",
         "docker": 10651733
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 10753799
       }
     ],
     "outline/outline": [
@@ -15416,6 +15520,10 @@
       {
         "date": "2026-11-23",
         "docker": 17357356
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 17613855
       }
     ],
     "SigNoz/signoz": [
@@ -15474,6 +15582,10 @@
       {
         "date": "2026-11-23",
         "docker": 1397061
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 1429985
       }
     ],
     "n8n-io/n8n": [
@@ -15546,6 +15658,11 @@
         "date": "2026-11-23",
         "npm": 532929,
         "docker": 290009282
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 292827876,
+        "npm": 504387
       }
     ],
     "rustdesk/rustdesk": [
@@ -15604,6 +15721,10 @@
       {
         "date": "2026-11-23",
         "docker": 30063744
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 30563678
       }
     ],
     "grafana/grafana": [
@@ -15662,6 +15783,10 @@
       {
         "date": "2026-11-23",
         "docker": 5400411124
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 5407651957
       }
     ],
     "strapi/strapi": [
@@ -15720,6 +15845,10 @@
       {
         "date": "2026-11-23",
         "npm": 1170787
+      },
+      {
+        "date": "2026-11-29",
+        "npm": 1157410
       }
     ],
     "apache/superset": [
@@ -15778,6 +15907,10 @@
       {
         "date": "2026-11-23",
         "docker": 610060543
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 610356192
       }
     ],
     "TryGhost/Ghost": [
@@ -15850,6 +15983,11 @@
         "date": "2026-11-23",
         "docker": 383267039,
         "npm": 21261
+      },
+      {
+        "date": "2026-11-29",
+        "npm": 20623,
+        "docker": 383550329
       }
     ],
     "appwrite/appwrite": [
@@ -15908,6 +16046,10 @@
       {
         "date": "2026-11-23",
         "docker": 10826943
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 10863407
       }
     ],
     "meilisearch/meilisearch": [
@@ -15966,6 +16108,10 @@
       {
         "date": "2026-11-23",
         "docker": 68245469
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 69656833
       }
     ],
     "dani-garcia/vaultwarden": [
@@ -16024,6 +16170,10 @@
       {
         "date": "2026-11-23",
         "docker": 366361044
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 369767501
       }
     ],
     "PostHog/posthog": [
@@ -16096,6 +16246,11 @@
         "date": "2026-11-23",
         "npm": 106667544,
         "docker": 36517025
+      },
+      {
+        "date": "2026-11-29",
+        "npm": 109620350,
+        "docker": 36692187
       }
     ],
     "umami-software/umami": [
@@ -16154,6 +16309,10 @@
       {
         "date": "2026-11-23",
         "npm": 30659
+      },
+      {
+        "date": "2026-11-29",
+        "npm": 35115
       }
     ],
     "documenso/documenso": [
@@ -16212,6 +16371,10 @@
       {
         "date": "2026-11-23",
         "docker": 997219
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 1022130
       }
     ],
     "bram2w/baserow": [
@@ -16270,6 +16433,10 @@
       {
         "date": "2026-11-23",
         "docker": 3889890
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 3953578
       }
     ],
     "knadh/listmonk": [
@@ -16328,6 +16495,10 @@
       {
         "date": "2026-11-23",
         "docker": 8602198
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 8660637
       }
     ],
     "zadam/trilium": [
@@ -16386,6 +16557,10 @@
       {
         "date": "2026-11-23",
         "docker": 14178296
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 14198967
       }
     ],
     "taigaio/taiga-back": [
@@ -16444,6 +16619,10 @@
       {
         "date": "2026-11-23",
         "docker": 2421966
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 2431694
       }
     ],
     "valkey-io/valkey": [
@@ -16502,6 +16681,10 @@
       {
         "date": "2026-11-23",
         "docker": 424288511
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 437495216
       }
     ],
     "ollama/ollama": [
@@ -16560,6 +16743,10 @@
       {
         "date": "2026-11-23",
         "docker": 204453385
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 207150280
       }
     ],
     "qdrant/qdrant": [
@@ -16618,6 +16805,10 @@
       {
         "date": "2026-11-23",
         "docker": 59956574
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 61470011
       }
     ],
     "chroma-core/chroma": [
@@ -16676,6 +16867,10 @@
       {
         "date": "2026-11-23",
         "docker": 9224608
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 9377650
       }
     ],
     "netdata/netdata": [
@@ -16734,6 +16929,10 @@
       {
         "date": "2026-11-23",
         "docker": 532677812
+      },
+      {
+        "date": "2026-11-29",
+        "docker": 533316639
       }
     ],
     "caprover/caprover": [
@@ -16792,6 +16991,10 @@
       {
         "date": "2026-11-23",
         "npm": 48915
+      },
+      {
+        "date": "2026-11-29",
+        "npm": 47821
       }
     ]
   }
