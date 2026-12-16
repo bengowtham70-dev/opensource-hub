@@ -1,149 +1,149 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T01:57:57.391Z",
+  "generatedAt": "2026-12-16T16:46:49.096Z",
   "source": "actions",
   "stars": {
-    "toeverything/AFFiNE": 82953,
-    "usebruno/bruno": 48893,
-    "penpot/penpot": 63512,
-    "zulip/zulip": 26451,
-    "LibreOffice/core": 4793,
-    "GNOME/gimp": 6667,
-    "Inkscape/inkscape": 4194,
-    "nextcloud/server": 37865,
-    "bitwarden/clients": 14447,
-    "keepassxreboot/keepassxc": 30630,
-    "jitsi/jitsi-meet": 30428,
-    "mattermost/focalboard": 26590,
-    "makeplane/plane": 64286,
+    "toeverything/AFFiNE": 82990,
+    "usebruno/bruno": 48897,
+    "penpot/penpot": 63541,
+    "zulip/zulip": 26457,
+    "LibreOffice/core": 4798,
+    "GNOME/gimp": 6666,
+    "Inkscape/inkscape": 4197,
+    "nextcloud/server": 37873,
+    "bitwarden/clients": 14449,
+    "keepassxreboot/keepassxc": 30649,
+    "jitsi/jitsi-meet": 30436,
+    "mattermost/focalboard": 26589,
+    "makeplane/plane": 64315,
     "wekan/wekan": 21190,
-    "nocodb/nocodb": 65743,
-    "excalidraw/excalidraw": 137499,
-    "languagetool-org/languagetool": 15370,
-    "KDE/kdenlive": 6319,
-    "metabase/metabase": 50960,
-    "supabase/supabase": 116013,
-    "goauthentik/authentik": 26683,
-    "coollabsio/coolify": 68345,
-    "go-vikunja/vikunja": 6372,
-    "navidrome/navidrome": 25368,
-    "opf/openproject": 18349,
-    "laurent22/joplin": 57631,
-    "darktable-org/darktable": 13631,
+    "nocodb/nocodb": 65747,
+    "excalidraw/excalidraw": 137541,
+    "languagetool-org/languagetool": 15374,
+    "KDE/kdenlive": 6328,
+    "metabase/metabase": 50970,
+    "supabase/supabase": 116033,
+    "goauthentik/authentik": 26690,
+    "coollabsio/coolify": 68378,
+    "go-vikunja/vikunja": 6374,
+    "navidrome/navidrome": 25374,
+    "opf/openproject": 18366,
+    "laurent22/joplin": 57643,
+    "darktable-org/darktable": 13635,
     "containers/podman-desktop": 8263,
-    "immich-app/immich": 121571,
-    "jellyfin/jellyfin": 60565,
-    "calcom/cal.com": 50880,
-    "Stirling-Tools/Stirling-PDF": 98951,
-    "activepieces/activepieces": 26121,
-    "twentyhq/twenty": 62301,
-    "matomo-org/matomo": 22100,
-    "haiwen/seafile": 15546,
-    "keycloak/keycloak": 38393,
-    "minio/minio": 61213,
-    "dokku/dokku": 32273,
-    "louislam/uptime-kuma": 95609,
-    "revoltchat/backend": 3522,
+    "immich-app/immich": 121606,
+    "jellyfin/jellyfin": 60581,
+    "calcom/cal.com": 50897,
+    "Stirling-Tools/Stirling-PDF": 99017,
+    "activepieces/activepieces": 26138,
+    "twentyhq/twenty": 62320,
+    "matomo-org/matomo": 22102,
+    "haiwen/seafile": 15547,
+    "keycloak/keycloak": 38404,
+    "minio/minio": 61217,
+    "dokku/dokku": 32275,
+    "louislam/uptime-kuma": 95629,
+    "revoltchat/backend": 3521,
     "element-hq/element-web": 13708,
-    "mautic/mautic": 11226,
-    "writefreely/writefreely": 5310,
-    "formbricks/formbricks": 13394,
-    "LimeSurvey/LimeSurvey": 3821,
-    "Chocobozzz/PeerTube": 15477,
+    "mautic/mautic": 11231,
+    "writefreely/writefreely": 5311,
+    "formbricks/formbricks": 13398,
+    "LimeSurvey/LimeSurvey": 3822,
+    "Chocobozzz/PeerTube": 15478,
     "NatronGitHub/Natron": 5845,
-    "FreeCAD/freecad": 36593,
+    "FreeCAD/freecad": 36624,
     "JuliaLang/julia": 49332,
-    "chatwoot/chatwoot": 41520,
-    "zammad/zammad": 6201,
-    "akaunting/akaunting": 10383,
-    "medusajs/medusa": 37728,
-    "logseq/logseq": 45891,
-    "getlago/lago": 10994,
-    "mastodon/mastodon": 50675,
-    "LibreTranslate/LibreTranslate": 17984,
-    "home-assistant/core": 92901,
-    "outline/outline": 41585,
-    "SigNoz/signoz": 32849,
-    "AppFlowy-IO/AppFlowy": 80494,
-    "n8n-io/n8n": 214267,
-    "rustdesk/rustdesk": 135606,
-    "grafana/grafana": 78562,
-    "strapi/strapi": 73627,
-    "apache/superset": 75951,
-    "TryGhost/Ghost": 56046,
-    "appwrite/appwrite": 58943,
-    "meilisearch/meilisearch": 60225,
-    "VSCodium/vscodium": 34527,
-    "dani-garcia/vaultwarden": 72688,
-    "PostHog/posthog": 41587,
-    "umami-software/umami": 40832,
-    "documenso/documenso": 16115,
-    "bram2w/baserow": 6560,
-    "saleor/saleor": 23668,
-    "knadh/listmonk": 24716,
-    "zadam/trilium": 39504,
+    "chatwoot/chatwoot": 41546,
+    "zammad/zammad": 6208,
+    "akaunting/akaunting": 10385,
+    "medusajs/medusa": 37736,
+    "logseq/logseq": 45908,
+    "getlago/lago": 10997,
+    "mastodon/mastodon": 50681,
+    "LibreTranslate/LibreTranslate": 17986,
+    "home-assistant/core": 92916,
+    "outline/outline": 41591,
+    "SigNoz/signoz": 32856,
+    "AppFlowy-IO/AppFlowy": 80540,
+    "n8n-io/n8n": 214342,
+    "rustdesk/rustdesk": 135777,
+    "grafana/grafana": 78568,
+    "strapi/strapi": 73628,
+    "apache/superset": 75973,
+    "TryGhost/Ghost": 56050,
+    "appwrite/appwrite": 58964,
+    "meilisearch/meilisearch": 60231,
+    "VSCodium/vscodium": 34533,
+    "dani-garcia/vaultwarden": 72732,
+    "PostHog/posthog": 41594,
+    "umami-software/umami": 40848,
+    "documenso/documenso": 16120,
+    "bram2w/baserow": 6562,
+    "saleor/saleor": 23670,
+    "knadh/listmonk": 24724,
+    "zadam/trilium": 39511,
     "taigaio/taiga-back": 858,
-    "valkey-io/valkey": 28069,
-    "ollama/ollama": 190304,
-    "open-webui/open-webui": 161170,
-    "qdrant/qdrant": 36055,
-    "chroma-core/chroma": 29884,
-    "netdata/netdata": 81924,
-    "gravitational/teleport": 21206,
-    "KDE/krita": 10960,
-    "blender/blender": 23713,
-    "obsproject/obs-studio": 81020,
-    "paperless-ngx/paperless-ngx": 49355,
-    "mattermost/mattermost": 39862,
-    "pocketbase/pocketbase": 61536,
-    "typesense/typesense": 27245,
-    "NginxProxyManager/nginx-proxy-manager": 35052,
-    "caddyserver/caddy": 80145,
-    "woodpecker-ci/woodpecker": 8387,
-    "windmill-labs/windmill": 19119,
-    "pi-hole/pi-hole": 62788,
-    "AdguardTeam/AdGuardHome": 39326,
-    "BookStackApp/BookStack": 19181,
-    "RocketChat/Rocket.Chat": 46587,
-    "audacity/audacity": 19348,
-    "mltframework/shotcut": 15956,
-    "caprover/caprover": 15213,
-    "k3s-io/k3s": 34722,
-    "cryptpad/cryptpad": 8141
+    "valkey-io/valkey": 28071,
+    "ollama/ollama": 190374,
+    "open-webui/open-webui": 161238,
+    "qdrant/qdrant": 36062,
+    "chroma-core/chroma": 29896,
+    "netdata/netdata": 81930,
+    "gravitational/teleport": 21208,
+    "KDE/krita": 10963,
+    "blender/blender": 23775,
+    "obsproject/obs-studio": 81055,
+    "paperless-ngx/paperless-ngx": 49370,
+    "mattermost/mattermost": 39869,
+    "pocketbase/pocketbase": 61541,
+    "typesense/typesense": 27247,
+    "NginxProxyManager/nginx-proxy-manager": 35056,
+    "caddyserver/caddy": 80169,
+    "woodpecker-ci/woodpecker": 8394,
+    "windmill-labs/windmill": 19124,
+    "pi-hole/pi-hole": 62789,
+    "AdguardTeam/AdGuardHome": 39345,
+    "BookStackApp/BookStack": 19182,
+    "RocketChat/Rocket.Chat": 46598,
+    "audacity/audacity": 19352,
+    "mltframework/shotcut": 15959,
+    "caprover/caprover": 15214,
+    "k3s-io/k3s": 34734,
+    "cryptpad/cryptpad": 8143
   },
   "meta": {
     "toeverything/AFFiNE": {
-      "pushedAt": "2026-12-16T00:08:26Z",
+      "pushedAt": "2026-12-16T16:41:10Z",
       "archived": false,
       "createdAt": "2022-07-31T18:45:21Z",
       "latestTag": "v0.27.4"
     },
     "usebruno/bruno": {
-      "pushedAt": "2026-12-15T17:03:11Z",
+      "pushedAt": "2026-12-16T16:43:09Z",
       "archived": false,
       "createdAt": "2022-09-27T20:51:45Z",
       "latestTag": "v4.4.0"
     },
     "penpot/penpot": {
-      "pushedAt": "2026-12-15T22:57:19Z",
+      "pushedAt": "2026-12-16T16:13:08Z",
       "archived": false,
       "createdAt": "2015-12-29T22:09:07Z",
       "latestTag": "2.20.0"
     },
     "zulip/zulip": {
-      "pushedAt": "2026-12-16T01:35:18Z",
+      "pushedAt": "2026-12-16T08:52:44Z",
       "archived": false,
       "createdAt": "2015-09-25T16:37:25Z",
       "latestTag": "13.5"
     },
     "LibreOffice/core": {
-      "pushedAt": "2026-12-16T00:18:33Z",
+      "pushedAt": "2026-12-16T16:30:30Z",
       "archived": false,
       "createdAt": "2013-10-31T15:46:52Z",
       "latestTag": null
     },
     "GNOME/gimp": {
-      "pushedAt": "2026-12-15T23:16:10Z",
+      "pushedAt": "2026-12-16T16:35:43Z",
       "archived": false,
       "createdAt": "2012-06-03T13:37:45Z",
       "latestTag": null
@@ -155,13 +155,13 @@
       "latestTag": null
     },
     "nextcloud/server": {
-      "pushedAt": "2026-12-16T00:21:46Z",
+      "pushedAt": "2026-12-16T16:33:31Z",
       "archived": false,
       "createdAt": "2016-06-02T07:44:14Z",
       "latestTag": "v35.0.4"
     },
     "bitwarden/clients": {
-      "pushedAt": "2026-12-16T01:40:23Z",
+      "pushedAt": "2026-12-16T16:44:54Z",
       "archived": false,
       "createdAt": "2016-03-09T23:14:01Z",
       "latestTag": "web-v2026.11.4"
@@ -173,7 +173,7 @@
       "latestTag": "2.8.0"
     },
     "jitsi/jitsi-meet": {
-      "pushedAt": "2026-12-16T00:39:33Z",
+      "pushedAt": "2026-12-16T16:33:55Z",
       "archived": false,
       "createdAt": "2013-12-16T12:51:09Z",
       "latestTag": "stable/jitsi-meet_11509"
@@ -185,79 +185,79 @@
       "latestTag": "v8.0.0"
     },
     "makeplane/plane": {
-      "pushedAt": "2026-12-15T19:50:58Z",
+      "pushedAt": "2026-12-16T15:52:00Z",
       "archived": false,
       "createdAt": "2022-11-19T12:55:01Z",
       "latestTag": "v1.5.2"
     },
     "wekan/wekan": {
-      "pushedAt": "2026-12-15T16:05:19Z",
+      "pushedAt": "2026-12-16T13:47:40Z",
       "archived": false,
       "createdAt": "2014-01-21T01:26:28Z",
-      "latestTag": "v13.59"
+      "latestTag": "v13.64"
     },
     "nocodb/nocodb": {
-      "pushedAt": "2026-12-15T22:18:51Z",
+      "pushedAt": "2026-12-16T05:14:51Z",
       "archived": false,
       "createdAt": "2017-10-29T18:51:48Z",
       "latestTag": "2026.11.0"
     },
     "excalidraw/excalidraw": {
-      "pushedAt": "2026-12-15T20:56:00Z",
+      "pushedAt": "2026-12-16T09:30:42Z",
       "archived": false,
       "createdAt": "2020-01-02T01:04:43Z",
       "latestTag": "v0.18.1"
     },
     "languagetool-org/languagetool": {
-      "pushedAt": "2026-12-15T23:01:40Z",
+      "pushedAt": "2026-12-16T12:14:58Z",
       "archived": false,
       "createdAt": "2013-08-08T16:37:22Z",
       "latestTag": null
     },
     "KDE/kdenlive": {
-      "pushedAt": "2026-12-15T16:29:25Z",
+      "pushedAt": "2026-12-16T02:19:42Z",
       "archived": false,
       "createdAt": "2015-09-18T13:16:08Z",
       "latestTag": null
     },
     "metabase/metabase": {
-      "pushedAt": "2026-12-16T01:52:55Z",
+      "pushedAt": "2026-12-16T16:40:57Z",
       "archived": false,
       "createdAt": "2015-02-02T19:25:47Z",
-      "latestTag": "v0.65.10"
+      "latestTag": "v0.66.1"
     },
     "supabase/supabase": {
-      "pushedAt": "2026-12-16T01:18:30Z",
+      "pushedAt": "2026-12-16T16:42:06Z",
       "archived": false,
       "createdAt": "2019-10-12T05:56:49Z",
       "latestTag": "v1.26.08"
     },
     "goauthentik/authentik": {
-      "pushedAt": "2026-12-16T01:57:08Z",
+      "pushedAt": "2026-12-16T16:16:05Z",
       "archived": false,
       "createdAt": "2019-12-30T09:19:48Z",
       "latestTag": "version/2026.11.0"
     },
     "coollabsio/coolify": {
-      "pushedAt": "2026-12-15T22:28:11Z",
+      "pushedAt": "2026-12-16T16:45:17Z",
       "archived": false,
       "createdAt": "2021-01-25T20:54:01Z",
       "latestTag": "v4.7.11"
     },
     "go-vikunja/vikunja": {
-      "pushedAt": "2026-12-15T21:27:16Z",
+      "pushedAt": "2026-12-16T16:42:17Z",
       "archived": false,
       "createdAt": "2018-11-28T19:52:27Z",
       "latestTag": "v2.8.0"
     },
     "navidrome/navidrome": {
-      "pushedAt": "2026-12-16T01:45:48Z",
+      "pushedAt": "2026-12-16T16:13:08Z",
       "archived": false,
       "createdAt": "2016-02-24T23:25:12Z",
       "latestTag": "v0.65.0"
     },
     "opf/openproject": {
-      "pushedAt": "2026-12-15T22:50:06Z",
+      "pushedAt": "2026-12-16T16:39:07Z",
       "archived": false,
       "createdAt": "2012-11-28T09:59:11Z",
       "latestTag": "v18.0.2"
@@ -269,19 +269,19 @@
       "latestTag": "v3.7.24"
     },
     "darktable-org/darktable": {
-      "pushedAt": "2026-12-16T00:34:10Z",
+      "pushedAt": "2026-12-16T16:46:15Z",
       "archived": false,
       "createdAt": "2012-03-21T21:53:04Z",
       "latestTag": "release-5.6.2"
     },
     "containers/podman-desktop": {
-      "pushedAt": "2026-12-15T16:15:51Z",
+      "pushedAt": "2026-12-16T16:33:21Z",
       "archived": false,
       "createdAt": "2022-03-03T18:45:51Z",
       "latestTag": "v1.31.0"
     },
     "immich-app/immich": {
-      "pushedAt": "2026-12-15T18:32:35Z",
+      "pushedAt": "2026-12-16T16:42:13Z",
       "archived": false,
       "createdAt": "2022-02-03T15:56:27Z",
       "latestTag": "v3.4.2"
@@ -299,28 +299,28 @@
       "latestTag": "v6.2.0"
     },
     "Stirling-Tools/Stirling-PDF": {
-      "pushedAt": "2026-12-16T01:48:23Z",
+      "pushedAt": "2026-12-16T16:42:52Z",
       "archived": false,
       "createdAt": "2023-01-27T18:22:42Z",
       "latestTag": "v3.6.1"
     },
     "activepieces/activepieces": {
-      "pushedAt": "2026-12-15T22:16:18Z",
+      "pushedAt": "2026-12-16T16:28:09Z",
       "archived": false,
       "createdAt": "2022-12-03T02:52:46Z",
       "latestTag": "0.95.0"
     },
     "twentyhq/twenty": {
-      "pushedAt": "2026-12-16T01:03:08Z",
+      "pushedAt": "2026-12-16T16:45:38Z",
       "archived": false,
       "createdAt": "2022-12-01T13:04:40Z",
-      "latestTag": "twenty/v2.70.0"
+      "latestTag": "twenty/v2.72.0"
     },
     "matomo-org/matomo": {
-      "pushedAt": "2026-12-15T23:28:07Z",
+      "pushedAt": "2026-12-16T16:43:52Z",
       "archived": false,
       "createdAt": "2011-03-30T21:18:17Z",
-      "latestTag": "5.14.4"
+      "latestTag": "6.0.1"
     },
     "haiwen/seafile": {
       "pushedAt": "2026-12-15T07:01:51Z",
@@ -329,7 +329,7 @@
       "latestTag": "v9.0.5"
     },
     "keycloak/keycloak": {
-      "pushedAt": "2026-12-15T21:05:59Z",
+      "pushedAt": "2026-12-16T16:01:58Z",
       "archived": false,
       "createdAt": "2013-07-02T13:38:51Z",
       "latestTag": "26.8.3"
@@ -341,7 +341,7 @@
       "latestTag": "RELEASE.2025-10-15T17-29-55Z"
     },
     "dokku/dokku": {
-      "pushedAt": "2026-12-15T13:53:52Z",
+      "pushedAt": "2026-12-16T13:52:40Z",
       "archived": false,
       "createdAt": "2013-06-08T10:26:57Z",
       "latestTag": "v0.38.34"
@@ -359,13 +359,13 @@
       "latestTag": "v0.16.6"
     },
     "element-hq/element-web": {
-      "pushedAt": "2026-12-15T23:16:31Z",
+      "pushedAt": "2026-12-16T16:31:25Z",
       "archived": false,
       "createdAt": "2015-07-22T05:32:15Z",
       "latestTag": "v1.12.37"
     },
     "mautic/mautic": {
-      "pushedAt": "2026-12-15T21:21:04Z",
+      "pushedAt": "2026-12-16T16:41:09Z",
       "archived": false,
       "createdAt": "2013-08-19T00:36:28Z",
       "latestTag": "7.3.0"
@@ -377,13 +377,13 @@
       "latestTag": "v0.17.3"
     },
     "formbricks/formbricks": {
-      "pushedAt": "2026-12-16T01:13:26Z",
+      "pushedAt": "2026-12-16T16:34:33Z",
       "archived": false,
       "createdAt": "2022-06-06T04:25:21Z",
-      "latestTag": "6.2.11"
+      "latestTag": "6.3.0"
     },
     "LimeSurvey/LimeSurvey": {
-      "pushedAt": "2026-12-15T21:20:29Z",
+      "pushedAt": "2026-12-16T16:44:24Z",
       "archived": false,
       "createdAt": "2012-01-30T14:14:53Z",
       "latestTag": null
@@ -395,61 +395,61 @@
       "latestTag": "v9.0.1"
     },
     "NatronGitHub/Natron": {
-      "pushedAt": "2026-12-15T23:37:32Z",
+      "pushedAt": "2026-12-16T16:38:44Z",
       "archived": false,
       "createdAt": "2018-01-10T10:15:28Z",
       "latestTag": "v2.5.0"
     },
     "FreeCAD/freecad": {
-      "pushedAt": "2026-12-16T00:31:30Z",
+      "pushedAt": "2026-12-16T16:28:44Z",
       "archived": false,
       "createdAt": "2012-09-09T08:25:02Z",
       "latestTag": "26.3"
     },
     "JuliaLang/julia": {
-      "pushedAt": "2026-12-16T01:54:30Z",
+      "pushedAt": "2026-12-16T16:38:49Z",
       "archived": false,
       "createdAt": "2011-04-21T07:01:50Z",
       "latestTag": "v1.13.5"
     },
     "chatwoot/chatwoot": {
-      "pushedAt": "2026-12-15T20:03:33Z",
+      "pushedAt": "2026-12-16T12:41:13Z",
       "archived": false,
       "createdAt": "2019-08-14T06:50:51Z",
       "latestTag": "v4.20.3"
     },
     "zammad/zammad": {
-      "pushedAt": "2026-12-15T22:23:54Z",
+      "pushedAt": "2026-12-16T15:25:55Z",
       "archived": false,
       "createdAt": "2012-04-02T08:50:33Z",
       "latestTag": "7.3.1"
     },
     "akaunting/akaunting": {
-      "pushedAt": "2026-12-15T07:37:53Z",
+      "pushedAt": "2026-12-16T13:23:45Z",
       "archived": false,
       "createdAt": "2017-06-21T14:17:56Z",
       "latestTag": "3.3.3"
     },
     "medusajs/medusa": {
-      "pushedAt": "2026-12-15T22:03:43Z",
+      "pushedAt": "2026-12-16T16:43:22Z",
       "archived": false,
       "createdAt": "2020-01-18T13:39:04Z",
-      "latestTag": "v2.24.1"
+      "latestTag": "v2.24.2"
     },
     "logseq/logseq": {
-      "pushedAt": "2026-12-16T01:55:29Z",
+      "pushedAt": "2026-12-16T15:22:14Z",
       "archived": false,
       "createdAt": "2020-05-23T00:06:06Z",
       "latestTag": "2.0.4"
     },
     "getlago/lago": {
-      "pushedAt": "2026-12-15T23:35:59Z",
+      "pushedAt": "2026-12-16T16:22:37Z",
       "archived": false,
       "createdAt": "2022-02-28T09:22:45Z",
       "latestTag": "v1.58.0"
     },
     "mastodon/mastodon": {
-      "pushedAt": "2026-12-15T15:40:37Z",
+      "pushedAt": "2026-12-16T15:59:45Z",
       "archived": false,
       "createdAt": "2016-02-22T15:01:25Z",
       "latestTag": "v5.0.2"
@@ -461,22 +461,22 @@
       "latestTag": "v1.11.0"
     },
     "home-assistant/core": {
-      "pushedAt": "2026-12-16T01:55:53Z",
+      "pushedAt": "2026-12-16T16:45:43Z",
       "archived": false,
       "createdAt": "2013-09-17T07:29:48Z",
       "latestTag": "2026.12.2"
     },
     "outline/outline": {
-      "pushedAt": "2026-12-15T21:48:13Z",
+      "pushedAt": "2026-12-16T13:56:51Z",
       "archived": false,
       "createdAt": "2016-05-22T21:31:47Z",
       "latestTag": "v1.13.0"
     },
     "SigNoz/signoz": {
-      "pushedAt": "2026-12-15T21:40:20Z",
+      "pushedAt": "2026-12-16T16:41:09Z",
       "archived": false,
       "createdAt": "2021-01-03T12:44:36Z",
-      "latestTag": "v0.154.1"
+      "latestTag": "v0.155.0"
     },
     "AppFlowy-IO/AppFlowy": {
       "pushedAt": "2026-12-11T08:25:22Z",
@@ -485,49 +485,49 @@
       "latestTag": "0.15.3"
     },
     "n8n-io/n8n": {
-      "pushedAt": "2026-12-15T23:44:55Z",
+      "pushedAt": "2026-12-16T16:45:55Z",
       "archived": false,
       "createdAt": "2019-06-22T09:24:21Z",
-      "latestTag": "n8n@3.6.4"
+      "latestTag": "n8n@3.6.5"
     },
     "rustdesk/rustdesk": {
-      "pushedAt": "2026-12-16T01:42:16Z",
+      "pushedAt": "2026-12-16T15:55:50Z",
       "archived": false,
       "createdAt": "2020-09-28T15:36:08Z",
       "latestTag": "1.5.5"
     },
     "grafana/grafana": {
-      "pushedAt": "2026-12-16T01:49:03Z",
+      "pushedAt": "2026-12-16T16:46:21Z",
       "archived": false,
       "createdAt": "2013-12-11T15:59:56Z",
       "latestTag": "v13.4.0"
     },
     "strapi/strapi": {
-      "pushedAt": "2026-12-15T21:22:02Z",
+      "pushedAt": "2026-12-16T16:36:39Z",
       "archived": false,
       "createdAt": "2015-09-30T15:34:48Z",
-      "latestTag": "v5.66.0"
+      "latestTag": "v5.67.0"
     },
     "apache/superset": {
-      "pushedAt": "2026-12-16T01:49:12Z",
+      "pushedAt": "2026-12-16T16:01:24Z",
       "archived": false,
       "createdAt": "2015-07-21T18:55:34Z",
       "latestTag": "6.1.0"
     },
     "TryGhost/Ghost": {
-      "pushedAt": "2026-12-16T01:56:19Z",
+      "pushedAt": "2026-12-16T16:45:35Z",
       "archived": false,
       "createdAt": "2013-05-04T11:09:13Z",
       "latestTag": "v6.84.0"
     },
     "appwrite/appwrite": {
-      "pushedAt": "2026-12-16T01:51:37Z",
+      "pushedAt": "2026-12-16T16:45:51Z",
       "archived": false,
       "createdAt": "2019-04-08T16:36:25Z",
       "latestTag": "2.8.0"
     },
     "meilisearch/meilisearch": {
-      "pushedAt": "2026-12-15T15:31:24Z",
+      "pushedAt": "2026-12-16T15:00:26Z",
       "archived": false,
       "createdAt": "2018-04-23T11:45:28Z",
       "latestTag": "v1.60.1"
@@ -557,31 +557,31 @@
       "latestTag": "v3.5.1"
     },
     "documenso/documenso": {
-      "pushedAt": "2026-12-15T13:55:34Z",
+      "pushedAt": "2026-12-16T12:12:16Z",
       "archived": false,
       "createdAt": "2023-03-12T16:28:56Z",
       "latestTag": "v2.23.1"
     },
     "bram2w/baserow": {
-      "pushedAt": "2026-12-16T01:22:26Z",
+      "pushedAt": "2026-12-16T16:29:14Z",
       "archived": false,
       "createdAt": "2020-07-20T09:32:04Z",
       "latestTag": "3.0.1"
     },
     "saleor/saleor": {
-      "pushedAt": "2026-12-15T11:49:53Z",
+      "pushedAt": "2026-12-16T10:57:04Z",
       "archived": false,
       "createdAt": "2013-02-12T16:46:39Z",
       "latestTag": "3.23.54"
     },
     "knadh/listmonk": {
-      "pushedAt": "2026-12-15T02:15:20Z",
+      "pushedAt": "2026-12-16T03:22:02Z",
       "archived": false,
       "createdAt": "2019-06-26T05:08:39Z",
       "latestTag": "v7.0.0-beta.3"
     },
     "zadam/trilium": {
-      "pushedAt": "2026-12-15T23:29:04Z",
+      "pushedAt": "2026-12-16T16:45:54Z",
       "archived": false,
       "createdAt": "2017-05-23T00:30:20Z",
       "latestTag": "v0.108.1"
@@ -593,25 +593,25 @@
       "latestTag": null
     },
     "valkey-io/valkey": {
-      "pushedAt": "2026-12-16T01:52:36Z",
+      "pushedAt": "2026-12-16T15:48:50Z",
       "archived": false,
       "createdAt": "2024-03-22T00:42:17Z",
       "latestTag": "9.2.2"
     },
     "ollama/ollama": {
-      "pushedAt": "2026-12-16T01:54:15Z",
+      "pushedAt": "2026-12-16T16:39:56Z",
       "archived": false,
       "createdAt": "2023-06-26T19:39:32Z",
       "latestTag": "v0.40.22"
     },
     "open-webui/open-webui": {
-      "pushedAt": "2026-12-15T22:30:46Z",
+      "pushedAt": "2026-12-16T15:25:33Z",
       "archived": false,
       "createdAt": "2023-10-06T22:08:27Z",
       "latestTag": "v0.14.0"
     },
     "qdrant/qdrant": {
-      "pushedAt": "2026-12-16T00:11:50Z",
+      "pushedAt": "2026-12-16T16:35:21Z",
       "archived": false,
       "createdAt": "2020-05-30T21:37:01Z",
       "latestTag": "v1.20.4"
@@ -623,7 +623,7 @@
       "latestTag": "1.5.9"
     },
     "netdata/netdata": {
-      "pushedAt": "2026-12-16T00:15:10Z",
+      "pushedAt": "2026-12-16T16:21:18Z",
       "archived": false,
       "createdAt": "2013-06-17T18:39:10Z",
       "latestTag": "v2.13.0"
@@ -635,34 +635,34 @@
       "latestTag": "v18.11.10"
     },
     "KDE/krita": {
-      "pushedAt": "2026-12-15T10:32:41Z",
+      "pushedAt": "2026-12-16T12:53:53Z",
       "archived": false,
       "createdAt": "2015-10-09T19:24:19Z",
       "latestTag": null
     },
     "blender/blender": {
-      "pushedAt": "2026-12-15T20:30:51Z",
+      "pushedAt": "2026-12-16T15:41:51Z",
       "archived": false,
       "createdAt": "2019-10-09T12:47:28Z",
       "latestTag": null
     },
     "obsproject/obs-studio": {
-      "pushedAt": "2026-12-16T00:43:07Z",
+      "pushedAt": "2026-12-16T16:36:23Z",
       "archived": false,
       "createdAt": "2013-10-01T02:40:31Z",
       "latestTag": "33.0.3"
     },
     "paperless-ngx/paperless-ngx": {
-      "pushedAt": "2026-12-16T01:42:31Z",
+      "pushedAt": "2026-12-16T16:46:24Z",
       "archived": false,
       "createdAt": "2022-02-12T21:56:52Z",
       "latestTag": "v3.6.1"
     },
     "mattermost/mattermost": {
-      "pushedAt": "2026-12-16T00:21:57Z",
+      "pushedAt": "2026-12-16T16:36:54Z",
       "archived": false,
       "createdAt": "2015-06-15T06:50:02Z",
-      "latestTag": "v12.1.1"
+      "latestTag": "v12.2.0"
     },
     "pocketbase/pocketbase": {
       "pushedAt": "2026-10-26T18:07:11Z",
@@ -695,10 +695,10 @@
       "latestTag": "v3.21.0"
     },
     "windmill-labs/windmill": {
-      "pushedAt": "2026-12-15T22:00:40Z",
+      "pushedAt": "2026-12-16T16:46:10Z",
       "archived": false,
       "createdAt": "2022-05-05T02:21:17Z",
-      "latestTag": "v1.910.0"
+      "latestTag": "v1.910.1"
     },
     "pi-hole/pi-hole": {
       "pushedAt": "2026-12-13T14:33:44Z",
@@ -707,25 +707,25 @@
       "latestTag": "v6.6"
     },
     "AdguardTeam/AdGuardHome": {
-      "pushedAt": "2026-12-15T13:41:04Z",
+      "pushedAt": "2026-12-16T12:27:05Z",
       "archived": false,
       "createdAt": "2016-07-06T10:31:47Z",
       "latestTag": "v1.0.2"
     },
     "BookStackApp/BookStack": {
-      "pushedAt": "2026-12-15T22:21:20Z",
+      "pushedAt": "2026-12-16T12:08:34Z",
       "archived": false,
       "createdAt": "2015-08-29T10:26:44Z",
-      "latestTag": "v26.12"
+      "latestTag": "v26.12.1"
     },
     "RocketChat/Rocket.Chat": {
-      "pushedAt": "2026-12-16T01:55:32Z",
+      "pushedAt": "2026-12-16T16:46:18Z",
       "archived": false,
       "createdAt": "2015-05-19T07:36:09Z",
       "latestTag": "9.1.0"
     },
     "audacity/audacity": {
-      "pushedAt": "2026-12-15T16:00:00Z",
+      "pushedAt": "2026-12-16T13:50:40Z",
       "archived": false,
       "createdAt": "2015-03-26T10:46:17Z",
       "latestTag": "Audacity-4.0.2"
@@ -743,13 +743,13 @@
       "latestTag": "v1.17.0"
     },
     "k3s-io/k3s": {
-      "pushedAt": "2026-12-15T18:55:37Z",
+      "pushedAt": "2026-12-16T06:43:16Z",
       "archived": false,
       "createdAt": "2018-05-31T01:37:46Z",
       "latestTag": "v1.37.3+k3s1"
     },
     "cryptpad/cryptpad": {
-      "pushedAt": "2026-12-15T16:14:51Z",
+      "pushedAt": "2026-12-16T14:20:25Z",
       "archived": false,
       "createdAt": "2014-10-31T15:46:17Z",
       "latestTag": "2026.10.2"
