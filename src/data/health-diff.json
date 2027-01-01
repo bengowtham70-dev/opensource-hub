@@ -1,609 +1,609 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T04:15:32.275Z",
+  "generatedAt": "2027-01-01T15:43:07.544Z",
   "windowDays": 30,
   "repos": {
     "toeverything/AFFiNE": {
-      "starsDelta": 7210,
+      "starsDelta": 2207,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "usebruno/bruno": {
-      "starsDelta": 704,
+      "starsDelta": 444,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "penpot/penpot": {
-      "starsDelta": 1062,
+      "starsDelta": 973,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "zulip/zulip": {
-      "starsDelta": 210,
+      "starsDelta": 225,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "LibreOffice/core": {
-      "starsDelta": 141,
+      "starsDelta": 146,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "GNOME/gimp": {
-      "starsDelta": 77,
+      "starsDelta": 63,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "Inkscape/inkscape": {
-      "starsDelta": 97,
+      "starsDelta": 73,
       "freshness": "stale",
-      "daysSincePush": 1734,
+      "daysSincePush": 1764,
       "archived": false
     },
     "nextcloud/server": {
-      "starsDelta": 299,
+      "starsDelta": 434,
       "downloadsDelta": {
-        "docker": 9723371
+        "docker": 9757554
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "bitwarden/clients": {
-      "starsDelta": 229,
+      "starsDelta": 234,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "keepassxreboot/keepassxc": {
-      "starsDelta": 609,
+      "starsDelta": 728,
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 5,
       "archived": false
     },
     "jitsi/jitsi-meet": {
-      "starsDelta": 152,
+      "starsDelta": 191,
       "downloadsDelta": {
-        "docker": 141585
+        "docker": 405112
       },
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 1,
       "archived": false
     },
     "mattermost/focalboard": {
-      "starsDelta": 40,
+      "starsDelta": 13,
       "downloadsDelta": {
-        "docker": 45581
+        "docker": 58437
       },
       "freshness": "stale",
-      "daysSincePush": 197,
+      "daysSincePush": 227,
       "archived": false
     },
     "makeplane/plane": {
-      "starsDelta": 1725,
+      "starsDelta": 1317,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "wekan/wekan": {
-      "starsDelta": 34,
+      "starsDelta": 24,
       "downloadsDelta": {
-        "docker": 168957
+        "docker": 152538
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "nocodb/nocodb": {
-      "starsDelta": 262,
+      "starsDelta": 214,
       "downloadsDelta": {
-        "docker": 821290
+        "docker": 771291
       },
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 1,
       "archived": false
     },
     "excalidraw/excalidraw": {
-      "starsDelta": 1677,
+      "starsDelta": 1722,
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 4,
       "archived": false
     },
     "languagetool-org/languagetool": {
-      "starsDelta": 92,
+      "starsDelta": 116,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "KDE/kdenlive": {
-      "starsDelta": 211,
+      "starsDelta": 225,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "metabase/metabase": {
-      "starsDelta": 644,
+      "starsDelta": 452,
       "downloadsDelta": {
-        "docker": 3819190
+        "docker": 3655220
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "supabase/supabase": {
-      "starsDelta": 1303,
+      "starsDelta": 1019,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "goauthentik/authentik": {
-      "starsDelta": 329,
+      "starsDelta": 335,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "coollabsio/coolify": {
-      "starsDelta": 1935,
+      "starsDelta": 1424,
       "downloadsDelta": {
-        "docker": 1749147
+        "docker": 1333225
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "go-vikunja/vikunja": {
-      "starsDelta": 295,
+      "starsDelta": 294,
       "downloadsDelta": {
-        "docker": 1582017
+        "docker": 1769826
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "navidrome/navidrome": {
-      "starsDelta": 626,
+      "starsDelta": 597,
       "downloadsDelta": {
-        "docker": 4968226
+        "docker": 5700013
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "opf/openproject": {
-      "starsDelta": 986,
+      "starsDelta": 786,
       "downloadsDelta": {
-        "docker": 710114
+        "docker": 990326
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "laurent22/joplin": {
-      "starsDelta": 455,
+      "starsDelta": 464,
       "downloadsDelta": {
-        "npm": 5961
+        "npm": 7263
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "darktable-org/darktable": {
-      "starsDelta": 164,
+      "starsDelta": 365,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "containers/podman-desktop": {
-      "starsDelta": 107,
+      "starsDelta": 80,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "immich-app/immich": {
-      "starsDelta": 2665,
+      "starsDelta": 4361,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "jellyfin/jellyfin": {
-      "starsDelta": 1054,
+      "starsDelta": 1240,
       "downloadsDelta": {
-        "docker": 26941353
+        "docker": 24012277
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "calcom/cal.com": {
-      "starsDelta": 889,
+      "starsDelta": 677,
       "downloadsDelta": {
-        "docker": 234882
+        "docker": 235505
       },
       "freshness": "fresh",
-      "daysSincePush": 18,
+      "daysSincePush": 7,
       "archived": false
     },
     "Stirling-Tools/Stirling-PDF": {
-      "starsDelta": 2303,
+      "starsDelta": 2588,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "activepieces/activepieces": {
-      "starsDelta": 492,
+      "starsDelta": 591,
       "downloadsDelta": {
-        "docker": 98656
+        "docker": 143305
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "twentyhq/twenty": {
-      "starsDelta": 1469,
+      "starsDelta": 1248,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "matomo-org/matomo": {
-      "starsDelta": 81,
+      "starsDelta": 62,
       "downloadsDelta": {
-        "docker": 1242711
+        "docker": 1173354
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "haiwen/seafile": {
-      "starsDelta": 94,
+      "starsDelta": 72,
       "freshness": "fresh",
-      "daysSincePush": 6,
+      "daysSincePush": 2,
       "archived": false
     },
     "keycloak/keycloak": {
-      "starsDelta": 520,
+      "starsDelta": 665,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "minio/minio": {
-      "starsDelta": -2,
+      "starsDelta": 17,
       "freshness": "stale",
-      "daysSincePush": 221,
+      "daysSincePush": 251,
       "archived": true
     },
     "dokku/dokku": {
-      "starsDelta": 26,
+      "starsDelta": 45,
       "downloadsDelta": {
-        "docker": 10267
+        "docker": 13158
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "louislam/uptime-kuma": {
-      "starsDelta": 1925,
+      "starsDelta": 1054,
       "downloadsDelta": {
-        "docker": 12661656
+        "docker": 13665594
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "revoltchat/backend": {
-      "starsDelta": 61,
+      "starsDelta": 37,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "element-hq/element-web": {
-      "starsDelta": 57,
+      "starsDelta": 51,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "mautic/mautic": {
-      "starsDelta": 258,
+      "starsDelta": 165,
       "downloadsDelta": {
-        "docker": 347839
+        "docker": 574726
       },
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 1,
       "archived": false
     },
     "writefreely/writefreely": {
-      "starsDelta": 16,
+      "starsDelta": 22,
       "downloadsDelta": {
-        "docker": 3373
+        "docker": 6312
       },
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 4,
       "archived": false
     },
     "formbricks/formbricks": {
-      "starsDelta": 114,
+      "starsDelta": 151,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "LimeSurvey/LimeSurvey": {
-      "starsDelta": 23,
+      "starsDelta": 22,
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 1,
       "archived": false
     },
     "Chocobozzz/PeerTube": {
-      "starsDelta": 59,
+      "starsDelta": 47,
       "downloadsDelta": {
-        "docker": 126104
+        "docker": 152518
       },
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 2,
       "archived": false
     },
     "NatronGitHub/Natron": {
-      "starsDelta": 164,
+      "starsDelta": 130,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "FreeCAD/freecad": {
-      "starsDelta": 898,
+      "starsDelta": 1274,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "JuliaLang/julia": {
-      "starsDelta": 85,
+      "starsDelta": 44,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "chatwoot/chatwoot": {
-      "starsDelta": 2142,
+      "starsDelta": 1288,
       "downloadsDelta": {
-        "docker": 668955
+        "docker": 655696
       },
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 1,
       "archived": false
     },
     "zammad/zammad": {
-      "starsDelta": 98,
+      "starsDelta": 79,
       "downloadsDelta": {
-        "docker": 46293
+        "docker": 92391
       },
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 1,
       "archived": false
     },
     "akaunting/akaunting": {
-      "starsDelta": 90,
+      "starsDelta": 65,
       "downloadsDelta": {
-        "docker": 49041
+        "docker": 62575
       },
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 1,
       "archived": false
     },
     "medusajs/medusa": {
-      "starsDelta": 499,
+      "starsDelta": 431,
       "downloadsDelta": {
-        "npm": 762597
+        "npm": -62610
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "logseq/logseq": {
-      "starsDelta": 318,
+      "starsDelta": 346,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "getlago/lago": {
-      "starsDelta": 200,
+      "starsDelta": 100,
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 1,
       "archived": false
     },
     "mastodon/mastodon": {
-      "starsDelta": 175,
+      "starsDelta": 357,
       "downloadsDelta": {
-        "docker": 60423
+        "docker": 97573
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "LibreTranslate/LibreTranslate": {
-      "starsDelta": 647,
+      "starsDelta": 348,
       "downloadsDelta": {
-        "docker": 484226
+        "docker": 526718
       },
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 5,
       "archived": false
     },
     "home-assistant/core": {
-      "starsDelta": 730,
+      "starsDelta": 860,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "outline/outline": {
-      "starsDelta": 298,
+      "starsDelta": 304,
       "downloadsDelta": {
-        "docker": 1275811
+        "docker": 1443018
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "SigNoz/signoz": {
-      "starsDelta": 270,
+      "starsDelta": 151,
       "downloadsDelta": {
-        "docker": 150946
+        "docker": 187823
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "AppFlowy-IO/AppFlowy": {
-      "starsDelta": 1749,
+      "starsDelta": 1299,
       "freshness": "fresh",
-      "daysSincePush": 16,
+      "daysSincePush": 9,
       "archived": false
     },
     "n8n-io/n8n": {
-      "starsDelta": 3429,
+      "starsDelta": 3422,
       "downloadsDelta": {
-        "docker": 14167456,
-        "npm": 36743
+        "docker": 15146416,
+        "npm": 230497
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "rustdesk/rustdesk": {
-      "starsDelta": 4640,
+      "starsDelta": 6514,
       "downloadsDelta": {
-        "docker": 2393357
+        "docker": 2644294
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "grafana/grafana": {
-      "starsDelta": 759,
+      "starsDelta": 325,
       "downloadsDelta": {
-        "docker": 35337874
+        "docker": 35764503
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "strapi/strapi": {
-      "starsDelta": 195,
+      "starsDelta": 41,
       "downloadsDelta": {
-        "npm": 233179
+        "npm": 90775
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "apache/superset": {
-      "starsDelta": 378,
+      "starsDelta": 393,
       "downloadsDelta": {
-        "docker": 2024348
+        "docker": 2194961
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "TryGhost/Ghost": {
-      "starsDelta": 309,
+      "starsDelta": 158,
       "downloadsDelta": {
-        "npm": 3934,
-        "docker": 1451322
+        "docker": 1504342,
+        "npm": 531
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "appwrite/appwrite": {
-      "starsDelta": 875,
+      "starsDelta": 920,
       "downloadsDelta": {
-        "docker": 134416
+        "docker": 205553
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "meilisearch/meilisearch": {
-      "starsDelta": 322,
+      "starsDelta": 313,
       "downloadsDelta": {
-        "docker": 7030068
+        "docker": 8133129
       },
-      "freshness": "fresh",
-      "daysSincePush": 0,
-      "archived": false
-    },
-    "VSCodium/vscodium": {
-      "starsDelta": 451,
       "freshness": "fresh",
       "daysSincePush": 2,
       "archived": false
     },
+    "VSCodium/vscodium": {
+      "starsDelta": 299,
+      "freshness": "fresh",
+      "daysSincePush": 1,
+      "archived": false
+    },
     "dani-garcia/vaultwarden": {
-      "starsDelta": 1847,
+      "starsDelta": 1691,
       "downloadsDelta": {
-        "docker": 17342905
+        "docker": 18800325
       },
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 1,
       "archived": false
     },
     "PostHog/posthog": {
-      "starsDelta": 693,
+      "starsDelta": 585,
       "downloadsDelta": {
-        "npm": 44057728,
-        "docker": 912106
+        "docker": 467315,
+        "npm": 9986829
       },
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 1,
       "archived": false
     },
     "umami-software/umami": {
-      "starsDelta": 656,
+      "starsDelta": 648,
       "downloadsDelta": {
-        "npm": 14486
+        "npm": -2477
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "documenso/documenso": {
-      "starsDelta": 343,
+      "starsDelta": 270,
       "downloadsDelta": {
-        "docker": 120171
+        "docker": 142011
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "bram2w/baserow": {
-      "starsDelta": 162,
+      "starsDelta": 220,
       "downloadsDelta": {
-        "docker": 307473
+        "docker": 367012
       },
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 1,
       "archived": false
     },
     "saleor/saleor": {
-      "starsDelta": 124,
+      "starsDelta": 80,
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 4,
       "archived": false
     },
     "knadh/listmonk": {
-      "starsDelta": 410,
+      "starsDelta": 400,
       "downloadsDelta": {
-        "docker": 245434
+        "docker": 292317
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "zadam/trilium": {
-      "starsDelta": 560,
+      "starsDelta": 566,
       "downloadsDelta": {
-        "docker": 106125
+        "docker": 118267
       },
       "freshness": "fresh",
       "daysSincePush": 0,
@@ -612,155 +612,155 @@
     "taigaio/taiga-back": {
       "starsDelta": 1,
       "downloadsDelta": {
-        "docker": 48561
+        "docker": 52531
       },
       "freshness": "fresh",
-      "daysSincePush": 3,
+      "daysSincePush": 2,
       "archived": false
     },
     "valkey-io/valkey": {
-      "starsDelta": 368,
+      "starsDelta": 265,
       "downloadsDelta": {
-        "docker": 69345899
+        "docker": 78497193
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "ollama/ollama": {
-      "starsDelta": 3103,
+      "starsDelta": 3345,
       "downloadsDelta": {
-        "docker": 13288482
+        "docker": 12257272
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "open-webui/open-webui": {
-      "starsDelta": 2460,
+      "starsDelta": 2647,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "qdrant/qdrant": {
-      "starsDelta": 457,
+      "starsDelta": 417,
       "downloadsDelta": {
-        "docker": 7478565
+        "docker": 8353702
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "chroma-core/chroma": {
-      "starsDelta": 190,
+      "starsDelta": 180,
       "downloadsDelta": {
-        "docker": 777368
+        "docker": 786847
       },
       "freshness": "fresh",
-      "daysSincePush": 4,
+      "daysSincePush": 6,
       "archived": false
     },
     "netdata/netdata": {
-      "starsDelta": 480,
+      "starsDelta": 362,
       "downloadsDelta": {
-        "docker": 3361666
+        "docker": 3254344
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "gravitational/teleport": {
-      "starsDelta": 95,
+      "starsDelta": 86,
       "freshness": "fresh",
-      "daysSincePush": 0,
+      "daysSincePush": 21,
       "archived": false
     },
     "KDE/krita": {
-      "starsDelta": 178,
+      "starsDelta": 275,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "blender/blender": {
-      "starsDelta": 1359,
+      "starsDelta": 1892,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "obsproject/obs-studio": {
-      "starsDelta": 1557,
+      "starsDelta": 1726,
       "freshness": "fresh",
-      "daysSincePush": 3,
+      "daysSincePush": 0,
       "archived": false
     },
     "paperless-ngx/paperless-ngx": {
-      "starsDelta": 1285,
+      "starsDelta": 1339,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "mattermost/mattermost": {
-      "starsDelta": 259,
+      "starsDelta": 234,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "pocketbase/pocketbase": {
-      "starsDelta": 4,
+      "starsDelta": 73,
       "freshness": "fresh",
-      "daysSincePush": 36,
+      "daysSincePush": 66,
       "archived": true
     },
     "typesense/typesense": {
-      "starsDelta": 121,
+      "starsDelta": 115,
       "freshness": "fresh",
-      "daysSincePush": 4,
+      "daysSincePush": 18,
       "archived": false
     },
     "NginxProxyManager/nginx-proxy-manager": {
-      "starsDelta": 321,
+      "starsDelta": 211,
       "freshness": "fresh",
-      "daysSincePush": 1,
+      "daysSincePush": 0,
       "archived": false
     },
     "caddyserver/caddy": {
-      "starsDelta": 1172,
+      "starsDelta": 864,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "woodpecker-ci/woodpecker": {
-      "starsDelta": 215,
+      "starsDelta": 170,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "windmill-labs/windmill": {
-      "starsDelta": 443,
+      "starsDelta": 527,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "pi-hole/pi-hole": {
-      "starsDelta": 685,
-      "freshness": "fresh",
-      "daysSincePush": 2,
-      "archived": false
-    },
-    "AdguardTeam/AdGuardHome": {
-      "starsDelta": 930,
+      "starsDelta": 901,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
+    "AdguardTeam/AdGuardHome": {
+      "starsDelta": 711,
+      "freshness": "fresh",
+      "daysSincePush": 2,
+      "archived": false
+    },
     "BookStackApp/BookStack": {
-      "starsDelta": 46,
+      "starsDelta": 30,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "RocketChat/Rocket.Chat": {
-      "starsDelta": 214,
+      "starsDelta": 384,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
@@ -768,34 +768,34 @@
     "audacity/audacity": {
       "starsDelta": 306,
       "freshness": "fresh",
-      "daysSincePush": 1,
+      "daysSincePush": 0,
       "archived": false
     },
     "mltframework/shotcut": {
-      "starsDelta": 279,
+      "starsDelta": 280,
       "freshness": "fresh",
-      "daysSincePush": 1,
+      "daysSincePush": 0,
       "archived": false
     },
     "caprover/caprover": {
-      "starsDelta": 10,
+      "starsDelta": 19,
       "downloadsDelta": {
-        "npm": 10904
+        "npm": -2606
       },
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "k3s-io/k3s": {
-      "starsDelta": 274,
+      "starsDelta": 278,
       "freshness": "fresh",
       "daysSincePush": 0,
       "archived": false
     },
     "cryptpad/cryptpad": {
-      "starsDelta": 80,
+      "starsDelta": 50,
       "freshness": "fresh",
-      "daysSincePush": 1,
+      "daysSincePush": 0,
       "archived": false
     }
   }
